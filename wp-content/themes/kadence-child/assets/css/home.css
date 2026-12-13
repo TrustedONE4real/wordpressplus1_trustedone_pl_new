@@ -13,7 +13,7 @@
   margin:0;background:#fff;color:var(--t1-mut);font:400 17px/1.6 var(--t1-sans);
   overflow-x:clip;-webkit-font-smoothing:antialiased;
 }
-html:has(.t1-home){scroll-padding-top:80px;scroll-behavior:smooth}
+html:has(.t1-home){scroll-padding-top:100px;scroll-behavior:smooth}
 .t1-home *,.t1-home *::before,.t1-home *::after{box-sizing:border-box;min-width:0}
 .t1-home a{color:var(--t1-acc)}
 .t1-home img{max-width:100%;height:auto;display:block}
@@ -31,8 +31,9 @@ html:has(.t1-home){scroll-padding-top:80px;scroll-behavior:smooth}
 .t1-header{position:sticky;top:0;z-index:50;background:rgba(238,244,247,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:background .2s,border-color .2s}
 .admin-bar .t1-header{top:32px}
 .t1-header.is-scrolled{background:rgba(255,255,255,.96);border-color:var(--t1-line)}
-.t1-header__inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
-.t1-logo img{height:40px;width:auto}
+.t1-header__inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:96px}
+.t1-logo{display:block;flex:none}
+.t1-logo img{height:68px;width:auto}
 .t1-nav{display:flex;gap:28px;align-items:center;font-size:15px;margin-left:auto}
 .t1-nav a{color:var(--t1-mut);text-decoration:none}
 .t1-nav a:hover{color:var(--t1-ink)}
@@ -114,11 +115,11 @@ html:has(.t1-home){scroll-padding-top:80px;scroll-behavior:smooth}
 
 /* Tablet i telefon */
 @media (max-width:860px){
-  .t1-header__inner{height:64px}
-  .t1-logo img{height:34px}
+  .t1-header__inner{height:76px}
+  .t1-logo img{height:52px}
   .t1-burger{display:block}
-  .t1-nav{position:fixed;inset:64px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:8px 24px 24px;background:#fff;border-bottom:1px solid var(--t1-line);box-shadow:0 16px 32px rgba(27,37,41,.08);font-size:18px;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
-  .admin-bar .t1-nav{top:110px}
+  .t1-nav{position:fixed;inset:76px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:8px 24px 24px;background:#fff;border-bottom:1px solid var(--t1-line);box-shadow:0 16px 32px rgba(27,37,41,.08);font-size:18px;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+  .admin-bar .t1-nav{top:122px}
   .t1-nav a{padding:14px 0;border-bottom:1px solid var(--t1-line)}
   .t1-nav a:last-child{border-bottom:0}
   .t1-menu-open .t1-nav{visibility:visible;opacity:1;transform:none;transition:opacity .2s,transform .2s}
