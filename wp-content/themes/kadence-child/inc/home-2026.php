@@ -13,6 +13,19 @@ function t1_home_lang(): string {
     return $lang === 'en' ? 'en' : 'pl';
 }
 
+/**
+ * Tekst do wyświetlenia: escapowanie i twarde spacje, żeby na końcu wiersza
+ * nie zostawały pojedyncze litery (i, w, z, a, o, u), liczby ani skróty.
+ */
+function t1_t($text): string {
+    $nb = "\u{00A0}";
+    $out = (string) $text;
+    $out = (string) preg_replace('/(?<=^|[\s(„"\x{00A0}])([aiouwzAIOUWZ])\s+/u', '$1' . $nb, $out);
+    $out = (string) preg_replace('/(\d)\s+(?=[\p{L}\d])/u', '$1' . $nb, $out);
+    $out = (string) preg_replace('/\b(mld|mln|tys\.|nr|ul\.|USD|PLN)\s+/u', '$1' . $nb, $out);
+    return esc_html($out);
+}
+
 function t1_home_content(): array {
     static $all = null;
     if ($all === null) {

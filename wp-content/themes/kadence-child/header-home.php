@@ -21,7 +21,7 @@ $logo_src = home_url('/wp-content/uploads/redesign-images/logo/trustedone-logo-n
 </head>
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
-<a class="t1-skip" href="#main"><?php echo esc_html($c['skip'] ?? ''); ?></a>
+<a class="t1-skip" href="#main"><?php echo t1_t($c['skip'] ?? ''); ?></a>
 
 <header class="t1-header" data-t1-header>
     <div class="t1-wrap t1-header__inner">
@@ -30,14 +30,14 @@ $logo_src = home_url('/wp-content/uploads/redesign-images/logo/trustedone-logo-n
         </a>
         <nav class="t1-nav" id="t1-nav" aria-label="<?php echo esc_attr($c['menu_label'] ?? 'Menu'); ?>" data-t1-nav>
             <?php foreach ($c['nav'] ?? [] as $item) : ?>
-                <a href="#<?php echo esc_attr($item['anchor']); ?>"><?php echo esc_html($item['label']); ?></a>
+                <a href="#<?php echo esc_attr($item['anchor']); ?>"><?php echo t1_t($item['label']); ?></a>
             <?php endforeach; ?>
         </nav>
         <div class="t1-header__actions">
-            <a class="t1-lang" href="<?php echo esc_url($other['url']); ?>" hreflang="<?php echo esc_attr($other['slug']); ?>" lang="<?php echo esc_attr($other['slug']); ?>" aria-label="<?php echo esc_attr($other['name']); ?>"><?php echo esc_html($other['label']); ?></a>
+            <a class="t1-lang" href="<?php echo esc_url($other['url']); ?>" hreflang="<?php echo esc_attr($other['slug']); ?>" lang="<?php echo esc_attr($other['slug']); ?>" aria-label="<?php echo esc_attr($other['name']); ?>"><?php echo t1_t($other['label']); ?></a>
             <button class="t1-burger" type="button" aria-expanded="false" aria-controls="t1-nav" data-t1-burger>
                 <span class="t1-burger__bars" aria-hidden="true"><span></span><span></span></span>
-                <span class="t1-sr"><?php echo esc_html($c['menu_label'] ?? 'Menu'); ?></span>
+                <span class="t1-sr"><?php echo t1_t($c['menu_label'] ?? 'Menu'); ?></span>
             </button>
         </div>
     </div>

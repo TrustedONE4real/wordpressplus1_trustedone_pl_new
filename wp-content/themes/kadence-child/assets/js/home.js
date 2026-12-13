@@ -56,6 +56,12 @@
         });
     }
 
+    // Twarde spacje po jednoliterowych słowach i liczbach (bez sierot na końcu wiersza).
+    function nb(html) {
+        var re = /(^|[\s(„"\u00a0])([aiouwzAIOUWZ])\s+/g;
+        return html.replace(re, '$1$2\u00a0').replace(re, '$1$2\u00a0').replace(/(\d)\s+(?=[^\s<])/g, '$1\u00a0');
+    }
+
     function topicsFor(source, key) {
         var d = data[source];
         if (!d || !d.categories || !d.categories[key] || !Array.isArray(d.categories[key].topics)) return [];
@@ -80,7 +86,7 @@
         el.innerHTML = items.map(function (t) {
             var st = ARROWS[t.status] ? t.status : 'stable';
             var cls = (st === 'new' || st === 'rising') ? ' class="is-up"' : '';
-            return '<li><span>' + esc(t.text) + '</span><i' + cls + '>' + ARROWS[st] + ' ' + esc(L[st] || st) + '</i></li>';
+            return '<li><span>' + nb(esc(t.text)) + '</span><i' + cls + '>' + ARROWS[st] + ' ' + esc(L[st] || st) + '</i></li>';
         }).join('');
     }
 
@@ -89,7 +95,7 @@
         var s = data.summary && data.summary.sectors && data.summary.sectors[key];
         var text = s && (s[cfg.lang] || s.pl);
         if (text) {
-            summaryEl.textContent = text;
+            summaryEl.textContent = nb(text);
             summaryEl.hidden = false;
         } else {
             summaryEl.hidden = true;

@@ -24,22 +24,22 @@ get_header('home');
     <section class="t1-hero" id="start">
         <svg class="t1-hero__spiro" id="spg" viewBox="0 0 400 400" fill="none" stroke="#538ea6" stroke-width="1.2" aria-hidden="true" focusable="false"></svg>
         <div class="t1-wrap t1-hero__inner">
-            <p class="t1-kicker"><?php echo esc_html($hero['kicker'] ?? ''); ?></p>
-            <h1><?php echo esc_html($hero['title'] ?? ''); ?></h1>
-            <p class="t1-lead"><?php echo esc_html($hero['description'] ?? ''); ?></p>
-            <a class="t1-btn" href="#kontakt"><?php echo esc_html($hero['cta'] ?? ''); ?></a>
+            <p class="t1-kicker"><?php echo t1_t($hero['kicker'] ?? ''); ?></p>
+            <h1><?php echo t1_t($hero['title'] ?? ''); ?></h1>
+            <p class="t1-lead"><?php echo t1_t($hero['description'] ?? ''); ?></p>
+            <a class="t1-btn" href="#kontakt"><?php echo t1_t($hero['cta'] ?? ''); ?></a>
         </div>
     </section>
 
     <section class="t1-section" id="uslugi">
         <div class="t1-wrap">
-            <h2><?php echo esc_html($services['title'] ?? ''); ?></h2>
+            <h2><?php echo t1_t($services['title'] ?? ''); ?></h2>
             <div class="t1-grid t1-grid--2">
                 <?php foreach ($services['items'] ?? [] as $item) : ?>
                     <article class="t1-item">
                         <?php echo t1_home_icon($item['icon'] ?? ''); // phpcs:ignore WordPress.Security.EscapeOutput ?>
-                        <h3><?php echo esc_html($item['title']); ?></h3>
-                        <p><?php echo esc_html($item['text']); ?></p>
+                        <h3><?php echo t1_t($item['title']); ?></h3>
+                        <p><?php echo t1_t($item['text']); ?></p>
                     </article>
                 <?php endforeach; ?>
             </div>
@@ -48,13 +48,13 @@ get_header('home');
 
     <section class="t1-section t1-section--alt" id="podejscie">
         <div class="t1-wrap">
-            <h2><?php echo esc_html($approach['title'] ?? ''); ?></h2>
+            <h2><?php echo t1_t($approach['title'] ?? ''); ?></h2>
             <div class="t1-grid t1-grid--3">
                 <?php foreach ($approach['items'] ?? [] as $item) : ?>
                     <article class="t1-item">
                         <?php echo t1_home_icon($item['icon'] ?? ''); // phpcs:ignore WordPress.Security.EscapeOutput ?>
-                        <h3><?php echo esc_html($item['title']); ?></h3>
-                        <p><?php echo esc_html($item['text']); ?></p>
+                        <h3><?php echo t1_t($item['title']); ?></h3>
+                        <p><?php echo t1_t($item['text']); ?></p>
                     </article>
                 <?php endforeach; ?>
             </div>
@@ -63,30 +63,30 @@ get_header('home');
 
     <section class="t1-section" id="projekty">
         <div class="t1-wrap">
-            <h2><?php echo esc_html($projects['title'] ?? ''); ?></h2>
+            <h2><?php echo t1_t($projects['title'] ?? ''); ?></h2>
             <ul class="t1-projects">
                 <?php foreach ($projects['items'] ?? [] as $item) : ?>
-                    <li><strong><?php echo esc_html($item['name']); ?></strong><span><?php echo esc_html($item['text']); ?></span></li>
+                    <li><strong><?php echo t1_t($item['name']); ?></strong><span><?php echo t1_t($item['text']); ?></span></li>
                 <?php endforeach; ?>
             </ul>
             <?php if (!empty($projects['note'])) : ?>
-                <p class="t1-note"><?php echo esc_html($projects['note']); ?></p>
+                <p class="t1-note"><?php echo t1_t($projects['note']); ?></p>
             <?php endif; ?>
         </div>
     </section>
 
     <section class="t1-section t1-section--alt" id="zespol">
         <div class="t1-wrap">
-            <h2><?php echo esc_html($team['title'] ?? ''); ?></h2>
+            <h2><?php echo t1_t($team['title'] ?? ''); ?></h2>
             <div class="t1-team">
                 <picture class="t1-team__photo">
                     <source srcset="<?php echo esc_url(home_url($team['photo_desktop'] ?? '')); ?>" media="(min-width: 768px)">
                     <img src="<?php echo esc_url(home_url($team['photo_mobile'] ?? '')); ?>" alt="<?php echo esc_attr($team['name'] ?? ''); ?>" width="500" height="625" loading="lazy" decoding="async">
                 </picture>
                 <div>
-                    <h3><?php echo esc_html($team['name'] ?? ''); ?></h3>
-                    <p class="t1-role"><?php echo esc_html($team['role'] ?? ''); ?></p>
-                    <p><?php echo esc_html($team['bio'] ?? ''); ?></p>
+                    <h3><?php echo t1_t($team['name'] ?? ''); ?></h3>
+                    <p class="t1-role"><?php echo t1_t($team['role'] ?? ''); ?></p>
+                    <p><?php echo t1_t($team['bio'] ?? ''); ?></p>
                 </div>
             </div>
         </div>
@@ -94,37 +94,37 @@ get_header('home');
 
     <section class="t1-section" id="trendy" data-t1-trends>
         <div class="t1-wrap">
-            <h2><?php echo esc_html($trends['title'] ?? ''); ?></h2>
+            <h2><?php echo t1_t($trends['title'] ?? ''); ?></h2>
             <div class="t1-tabs" role="tablist">
                 <?php $first = true; foreach ($trends['tabs'] ?? [] as $key => $label) : ?>
-                    <button type="button" role="tab" id="t1-tab-<?php echo esc_attr($key); ?>" aria-controls="t1-trends-panel" aria-selected="<?php echo $first ? 'true' : 'false'; ?>" tabindex="<?php echo $first ? '0' : '-1'; ?>" data-k="<?php echo esc_attr($key); ?>"><?php echo esc_html($label); ?></button>
+                    <button type="button" role="tab" id="t1-tab-<?php echo esc_attr($key); ?>" aria-controls="t1-trends-panel" aria-selected="<?php echo $first ? 'true' : 'false'; ?>" tabindex="<?php echo $first ? '0' : '-1'; ?>" data-k="<?php echo esc_attr($key); ?>"><?php echo t1_t($label); ?></button>
                 <?php $first = false; endforeach; ?>
             </div>
             <div class="t1-trends" id="t1-trends-panel" role="tabpanel" aria-labelledby="t1-tab-biznes" aria-live="polite">
                 <div>
-                    <h3><?php echo esc_html($trends['media_title'] ?? ''); ?></h3>
-                    <p class="t1-sub"><?php echo esc_html($trends['media_sub'] ?? ''); ?></p>
-                    <ol class="t1-list" data-t1-list="media"><li class="t1-list__info"><?php echo esc_html($trends['loading'] ?? ''); ?></li></ol>
+                    <h3><?php echo t1_t($trends['media_title'] ?? ''); ?></h3>
+                    <p class="t1-sub"><?php echo t1_t($trends['media_sub'] ?? ''); ?></p>
+                    <ol class="t1-list" data-t1-list="media"><li class="t1-list__info"><?php echo t1_t($trends['loading'] ?? ''); ?></li></ol>
                 </div>
                 <div>
-                    <h3><?php echo esc_html($trends['search_title'] ?? ''); ?></h3>
-                    <p class="t1-sub"><?php echo esc_html($trends['search_sub'] ?? ''); ?></p>
-                    <ol class="t1-list" data-t1-list="search"><li class="t1-list__info"><?php echo esc_html($trends['loading'] ?? ''); ?></li></ol>
+                    <h3><?php echo t1_t($trends['search_title'] ?? ''); ?></h3>
+                    <p class="t1-sub"><?php echo t1_t($trends['search_sub'] ?? ''); ?></p>
+                    <ol class="t1-list" data-t1-list="search"><li class="t1-list__info"><?php echo t1_t($trends['loading'] ?? ''); ?></li></ol>
                 </div>
             </div>
             <p class="t1-summary" data-t1-summary hidden></p>
-            <p class="t1-meta"><span data-t1-updated></span> <a href="<?php echo esc_url(home_url($trends['more_url'] ?? '/chmura/')); ?>"><?php echo esc_html($trends['more'] ?? ''); ?></a></p>
+            <p class="t1-meta"><span data-t1-updated></span> <a href="<?php echo esc_url(home_url($trends['more_url'] ?? '/chmura/')); ?>"><?php echo t1_t($trends['more'] ?? ''); ?></a></p>
         </div>
     </section>
 
     <section class="t1-contact" id="kontakt">
         <div class="t1-wrap">
-            <h2><?php echo esc_html($contact['title'] ?? ''); ?></h2>
-            <p><?php echo esc_html($contact['text'] ?? ''); ?></p>
-            <a class="t1-btn t1-btn--light" href="mailto:<?php echo esc_attr($contact['email'] ?? ''); ?>"><?php echo esc_html($contact['email'] ?? ''); ?></a>
+            <h2><?php echo t1_t($contact['title'] ?? ''); ?></h2>
+            <p><?php echo t1_t($contact['text'] ?? ''); ?></p>
+            <a class="t1-btn t1-btn--light" href="mailto:<?php echo esc_attr($contact['email'] ?? ''); ?>"><?php echo t1_t($contact['email'] ?? ''); ?></a>
             <p class="t1-contact__links">
                 <a href="<?php echo esc_url($contact['linkedin'] ?? ''); ?>" rel="noopener" target="_blank">LinkedIn</a>
-                <span><?php echo esc_html($contact['city'] ?? ''); ?></span>
+                <span><?php echo t1_t($contact['city'] ?? ''); ?></span>
             </p>
         </div>
     </section>
