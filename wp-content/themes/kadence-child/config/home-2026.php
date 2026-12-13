@@ -59,8 +59,8 @@ return [
             'name'  => 'Bartosz Lewicki',
             'role'  => 'Partner i współzałożyciel TrustedONE',
             'bio'   => 'Od 25 lat pracuje w mediach, PR i komunikacji korporacyjnej. Zaczynał w TVN, TVP i RMF FM, potem kierował komunikacją w OneMulti i Grupie ENERIS. Specjalizuje się w komunikacji kryzysowej, strategii i relacjach z mediami. Laureat Golden IPRA Award 2024 za kampanię społeczną „To Twój Wybór”.',
-            'photo_desktop' => '/wp-content/uploads/redesign-images/team/bartosz-lewicki_720.webp',
-            'photo_mobile'  => '/wp-content/uploads/redesign-images/team/bartosz-lewicki_500.webp',
+            'photo_desktop' => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_720.webp',
+            'photo_mobile'  => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_500.webp',
         ],
         'trends' => [
             'title' => 'Trendy w naszych branżach',
@@ -207,8 +207,8 @@ return [
             'name'  => 'Bartosz Lewicki',
             'role'  => 'Partner and co-founder of TrustedONE',
             'bio'   => 'He has worked in media, PR and corporate communications for 25 years. He started at TVN, TVP and RMF FM, then led communications at OneMulti and ENERIS Group. He specialises in crisis communications, strategy and media relations. Winner of the Golden IPRA Award 2024 for the social campaign "To Twój Wybór" (It\'s Your Choice).',
-            'photo_desktop' => '/wp-content/uploads/redesign-images/team/bartosz-lewicki_720.webp',
-            'photo_mobile'  => '/wp-content/uploads/redesign-images/team/bartosz-lewicki_500.webp',
+            'photo_desktop' => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_720.webp',
+            'photo_mobile'  => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_500.webp',
         ],
         'trends' => [
             'title' => 'Trends in our sectors',
