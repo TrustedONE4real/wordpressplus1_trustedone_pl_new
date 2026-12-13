@@ -1108,7 +1108,7 @@ rm -rf data/cache/*.cache
 
 5. **API keys:** ✅ READY
    - OpenAI: `sk-proj-USUNIETY_KLUCZ`
-   - Pexels: `pOB1HmfvAmHV3brvKJK5IL5Bpl8f3IIn6BOnM7ExbAcNevcll03t8Sl2`
+   - Pexels: `USUNIETY_KLUCZ`
 
 ---
 
