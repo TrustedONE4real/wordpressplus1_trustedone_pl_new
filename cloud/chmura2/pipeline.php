@@ -5,6 +5,11 @@ declare(strict_types=1);
 date_default_timezone_set('Europe/Warsaw');
 
 $basePath = __DIR__;
+
+$secretsLoader = dirname($basePath, 2) . '/trustedone-secrets-loader.php';
+if (is_file($secretsLoader)) {
+    require_once $secretsLoader;
+}
 $logDir = $basePath . '/logs';
 
 if (!is_dir($logDir) && !mkdir($logDir, 0775, true) && !is_dir($logDir)) {
@@ -158,6 +163,22 @@ function resolveApiKey(array $config): ?string
     $envValue = getenv($envKey);
     if ($envValue && trim($envValue) !== '') {
         return (string)$envValue;
+    }
+
+    if (function_exists('trustedone_secret')) {
+        $secret = trustedone_secret('OPENAI_API_KEY');
+        if ($secret !== null) {
+            return $secret;
+        }
+    }
+
+    // Klucz, który już leży na serwerze poza repozytorium.
+    $legacyFile = dirname(__DIR__) . '/.env-api-key';
+    if (is_file($legacyFile)) {
+        $legacy = trim((string)file_get_contents($legacyFile));
+        if ($legacy !== '') {
+            return $legacy;
+        }
     }
 
     return null;

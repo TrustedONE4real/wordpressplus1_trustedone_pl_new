@@ -1,0 +1,8 @@
+{
+  "api_key_env": "OPENAI_API_KEY",
+  "model": "gpt-4o-mini",
+  "temperature": 0.3,
+  "max_tokens": 2000,
+  "stage1_max_tokens": 1500,
+  "stage2_max_tokens": 2000
+}

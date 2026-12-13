@@ -41,6 +41,14 @@ function logMessage($message) {
 $apiKey = getenv('OPENAI_API_KEY') ?: '';
 
 if (empty($apiKey)) {
+    $secretsLoader = dirname($root) . '/trustedone-secrets-loader.php';
+    if (is_file($secretsLoader)) {
+        require_once $secretsLoader;
+        $apiKey = trustedone_secret('OPENAI_API_KEY') ?? '';
+    }
+}
+
+if (empty($apiKey)) {
     // Try reading from .env-api-key file (most reliable for cron)
     $apiKeyFile = $root . '/.env-api-key';
     if (file_exists($apiKeyFile)) {

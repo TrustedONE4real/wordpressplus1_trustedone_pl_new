@@ -556,7 +556,12 @@ define('LABS_FEEDBACK_EMAIL_FROM', 'kontakt@trustedpr.pl');
 define('LABS_SMTP_HOST', 'wordpress2574581.home.pl');
 define('LABS_SMTP_PORT', 587);
 define('LABS_SMTP_USER', 'kontakt@trustedpr.pl');
-define('LABS_SMTP_PASS', getenv('LABS_SMTP_PASS') ?: ''); // haslo SMTP trzymane poza repozytorium
+// Haslo SMTP trzymane poza repozytorium: zmienna srodowiskowa albo trustedone-secrets.php w katalogu glownym strony.
+$labs_secrets_loader = dirname(__DIR__, 3) . '/trustedone-secrets-loader.php';
+if (is_file($labs_secrets_loader)) {
+    require_once $labs_secrets_loader;
+}
+define('LABS_SMTP_PASS', function_exists('trustedone_secret') ? (trustedone_secret('LABS_SMTP_PASS') ?? '') : (getenv('LABS_SMTP_PASS') ?: ''));
 
 // ====================================
 // EMAIL NOTIFICATIONS SYSTEM (SMTP)

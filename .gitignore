@@ -16,13 +16,12 @@
 /wp-content/upgrade*/
 
 # Sekrety: nigdy w repo
+trustedone-secrets.php
 wp-config.php
 .env
 .env*
 **/config/credentials.php
 **/config/openai.local.json
-cloud/chmura1/config/openai.json
-cloud/chmura2/config/openai.json
 cloud/chmura1/config/newsapi.json
 .vscode/sftp.json
 

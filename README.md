@@ -14,10 +14,17 @@ Repozytorium z własnym kodem strony trustedone.pl (WordPress). Punkt wyjścia: 
 
 - Rdzeń WordPressa, motyw nadrzędny Kadence, wtyczki, `wp-content/uploads`, cache, logi i dane generowane (`data/`).
 - Motyw Ipsum (domyślny motyw z WordPress.org, bez zmian).
-- Sekrety: `wp-config.php`, `.env*`, `blog-rss/config/credentials.php`, klucze w `cloud/*/config/openai.json` i `newsapi.json`. W repo są tylko pliki `*.example.json` i `credentials.php.template`.
+- Sekrety: `wp-config.php`, `.env*`, `trustedone-secrets.php`, `blog-rss/config/credentials.php`, `cloud/chmura1/config/newsapi.json`. Pliki `cloud/*/config/openai.json` są w repo bez klucza.
 - `phpinfo.php`.
 
-## Konfiguracja na serwerze
+## Klucze i hasła
 
-- Klucze API: skopiuj `*.example.json` do pliku bez `.example` i wpisz klucz.
-- Hasło SMTP dla LABS (`labs-auth.php`) jest czytane ze zmiennej środowiskowej `LABS_SMTP_PASS`. W kopii z serwera było wpisane na stałe w kodzie.
+Kod czyta klucze w tej kolejności:
+
+1. zmienna środowiskowa (`OPENAI_API_KEY`, `NEWSAPI_KEY`, `LABS_SMTP_PASS`);
+2. plik `trustedone-secrets.php` w katalogu głównym strony (wzór: `trustedone-secrets.example.php`), czytany przez `trustedone-secrets-loader.php`;
+3. pliki, które już są na serwerze: `cloud/.env-api-key` (OpenAI), `cloud/chmura1/config/newsapi.json` (NewsAPI), `blog-rss/config/credentials.php` (RSS, Pexels).
+
+Pliki z punktów 2 i 3 nie są w repozytorium i wgranie plików z repo ich nie nadpisuje, więc crony działają dalej bez zmian. Pliki `.htaccess` w `cloud/` i `blog-rss/config/` blokują dostęp do nich z przeglądarki.
+
+Wyjątek: hasło SMTP dla LABS (`labs-auth.php`) było wpisane w kodzie. Nowa wersja czyta je z punktu 1 lub 2.

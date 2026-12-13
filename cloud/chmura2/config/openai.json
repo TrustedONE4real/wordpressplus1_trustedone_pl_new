@@ -1,0 +1,9 @@
+{
+  "api_key_env": "OPENAI_API_KEY",
+  "model_stage1": "gpt-4o-mini",
+  "model_stage2": "gpt-4o-mini",
+  "temperature": 0.25,
+  "max_tokens": 1200,
+  "request_timeout": 45,
+  "base_url": "https://api.openai.com/v1"
+}

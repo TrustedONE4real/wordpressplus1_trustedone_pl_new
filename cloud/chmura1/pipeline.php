@@ -14,6 +14,11 @@ if (!is_dir($logDir) && !mkdir($logDir, 0775, true) && !is_dir($logDir)) {
 $pipelineLog = $logDir . '/pipeline.log';
 $errorLog = $logDir . '/errors.log';
 
+$secretsLoader = dirname($basePath, 2) . '/trustedone-secrets-loader.php';
+if (is_file($secretsLoader)) {
+    require_once $secretsLoader;
+}
+
 require_once $basePath . '/services/NewsIngestionService.php';
 require_once $basePath . '/services/CanonicalMapperService.php';
 require_once $basePath . '/services/AIProcessorService.php';
@@ -202,6 +207,38 @@ function resolveApiKey(array $config, string $defaultEnvVar): ?string
         return (string)$envValue;
     }
 
+    if (function_exists('trustedone_secret')) {
+        $secret = trustedone_secret($defaultEnvVar);
+        if ($secret !== null) {
+            return $secret;
+        }
+    }
+
+    return legacyApiKey($defaultEnvVar);
+}
+
+/**
+ * Klucze z plików, które już leżą na serwerze (poza repozytorium).
+ */
+function legacyApiKey(string $name): ?string
+{
+    $files = [
+        'OPENAI_API_KEY' => [dirname(__DIR__) . '/.env-api-key'],
+        'NEWSAPI_KEY' => [__DIR__ . '/config/newsapi.json'],
+    ];
+    foreach ($files[$name] ?? [] as $file) {
+        if (!is_file($file)) {
+            continue;
+        }
+        $raw = trim((string)file_get_contents($file));
+        if (str_ends_with($file, '.json')) {
+            $data = json_decode($raw, true);
+            $raw = is_array($data) ? trim((string)($data['api_key'] ?? '')) : '';
+        }
+        if ($raw !== '') {
+            return $raw;
+        }
+    }
     return null;
 }
 
