@@ -77,6 +77,7 @@ if (empty($apiKey)) {
 
 // === Load Services ===
 require_once $root . '/services/TrendSummaryValidator.php';
+require_once $root . '/services/SectorSummaryGenerator.php';
 
 // === Fetch Trends Function ===
 function fetchTrends($apiUrl) {
@@ -287,6 +288,7 @@ $cache = [
     'timestamp' => date('Y-m-d\TH:i:s\Z'),
     'chmura1' => null,
     'chmura2' => null,
+    'sectors' => [],
 ];
 
 // Generate Chmura1 (NewsAPI) summary
@@ -313,6 +315,16 @@ if ($chmura2Data) {
     }
 } else {
     logMessage('⚠ Could not fetch Chmura2 data');
+}
+
+// Komentarze do trendów branżowych (strona główna: biznes, ESG, technologia)
+logMessage('Generating sector summaries...');
+try {
+    $sectorGenerator = new SectorSummaryGenerator($apiKey, $root);
+    $cache['sectors'] = $sectorGenerator->generate($chmura1Data ?: null, $chmura2Data ?: null, 'isNoiseKeyword');
+    logMessage('✓ Sector summaries: ' . implode(', ', array_keys($cache['sectors'])));
+} catch (Throwable $e) {
+    logMessage('ERROR sector summaries: ' . $e->getMessage());
 }
 
 // Save cache
