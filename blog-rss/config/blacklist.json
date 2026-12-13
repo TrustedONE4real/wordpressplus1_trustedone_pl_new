@@ -1,0 +1,39 @@
+{
+  "fake_entities": [
+    "dr hab. jan kowalski",
+    "prof. anna nowak",
+    "dr. piotr kowalczyk",
+    "wiedźmin 2",
+    "analitycy mckinsey przewidują",
+    "globaltech solutions",
+    "innovatech corp",
+    "techwave industries"
+  ],
+  "placeholder_patterns": [
+    "example\\.com",
+    "via\\.placeholder\\.com",
+    "lorem ipsum",
+    "źródło \\d+",
+    "\\[source\\]",
+    "test\\.com",
+    "sample\\.org"
+  ],
+  "ai_hallucination_patterns": [
+    "w ostatnich dniach temat .+ wywołał ogromne zainteresowanie",
+    "redakcja trustedone przeanalizowała wszystkie dostępne źródła",
+    "według najnowszych badań przeprowadzonych przez wiodące ośrodki",
+    "dr hab\\. jan kowalski z uniwersytetu warszawskiego",
+    "analitycy prognozują \\d+-\\d+% wzrost",
+    "eksperci są zgodni",
+    "podsumowując wszystkie dostępne informacje",
+    "wnioski płynące z analizy"
+  ],
+  "satirical_domains": [
+    "theonion.com",
+    "waterfordwhispersnews.com",
+    "newsthump.com",
+    "thedailymash.co.uk",
+    "thebeaverton.com"
+  ],
+  "description": "Blacklist for fake news detection. Used by FactChecker.php in RSS pipeline. ZASADA NADRZĘDNA: ZERO FAKE NEWS!"
+}

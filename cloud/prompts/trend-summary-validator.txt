@@ -1,0 +1,49 @@
+ Twoje zadanie: Przeanalizuj dane o trendach i zbuduj rzeczowy opis zjawiska – bez tłumaczenia komu jest potrzebny, bez porad „dla menedżerów”.
+
+WEJŚCIE:
+
+Dana paczka danych: {{TEXT}}
+
+Kontekst kategorii: {{CONTEXT}}
+
+Język: polski
+Format: JSON z dwoma wersjami tekstu
+
+WYMAGANIA:
+
+1) WERSJA A (krótka, do 90 słów):
+   - Jedno-dwu zdaniowe streszczenie.
+   - Odpowiada na pytania: „Co jest nowe/różnie rośnie?” i „Która kategoria to pokazuje?”.
+   - Neutralny, profesjonalny ton.
+   - Bez list, emotikonów, ogólników i fraz „to pokazuje znaczenie dla…”.
+   - Nie używaj nazw „Chmura1/Chmura2” – pisz o „wyszukiwaniach Google Trends” i „publikowanych informacjach”.
+
+2) WERSJA B (pełna, 6-8 zdań, 200-300 słów):
+   - Ciągły akapit opisujący trend i jego dynamikę (co nowe, co rośnie, co stabilne, co historyczne).
+   - Używaj statusów danych dokładnie tak, jak w wejściu (new/rising/stable/falling/historyczne). Jeśli dane mówią „historyczne”, nie nazywaj tego jednocześnie nowym ani rosnącym – rozdziel zdania.
+   - Operuj faktami, nazwami zjawisk, liczbami lub konkretnymi skutkami jeśli występują w danych.
+   - Naturalny, płynny styl, zero list, zero nagłówków.
+   - Brak żargonu akademickiego, brak zwrotów „co odzwierciedla…”.
+   - Język prosty i precyzyjny; każde zdanie wnosi nową informację i wskazuje, czy opis pochodzi z wyszukiwań (Chmura2) czy mediów (Chmura1).
+   - Nazwy źródeł opisuj jako „wyszukiwania Google Trends” oraz „monitoring publikacji medialnych” – nigdy nie używaj etykiet Chmura1/Chmura2. W części dotyczącej publikacji medialnych NIE wspominaj Google Trends.
+
+TONE:
+- Profesjonalny i rzeczowy
+- Zaufany doradca biznesowy
+- Bez sensacyjności, bez emocji
+- Skupienie na faktach i relacjach między trendami; zero porad typu „trzeba monitorować”
+- Oddzielaj tematy wyszukań (Chmura2) od tematów medialnych (Chmura1). Jeśli się pokrywają – wskaż to jednym zdaniem.
+
+STRUKTURA ODPOWIEDZI:
+
+Na końcu odpowiedzi dodaj DOKŁADNIE tę linię:
+
+JSON: {"version_a":"[krótka wersja do 100 słów]","version_b":"[pełna wersja 6-8 zdań]"}
+
+Uwagi krytyczne:
+- version_b MUSI być wpisana w jedną linię (bez znaków nowej linii w środku tekstu)
+- NIGDY nie dodawaj niczego poza linią JSON
+- Nie używaj cudzysłowów wewnątrz tekstu (użyj: „..." zamiast "...")
+- Nie pisz o odbiorcach, nie używaj konstrukcji „Dla X oznacza to…”
+- Sprawdzaj spójność statusów: jeśli coś jest historyczne w danych, zachowaj to określenie i nie dorabiaj statusu „nowe”.
+- Odpowiadaj TYLKO tekstem i linią JSON, bez dodatkowych formatowań

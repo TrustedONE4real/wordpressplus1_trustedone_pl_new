@@ -1,0 +1,23 @@
+Przeanalizuj nagłówki biznes/finanse (wyniki spółek, makroekonomia, giełda, M&A, bankowość). Zwróć maksymalnie 6 tematów (frazy 2-3 słowa) z "value" 1-100 wg znaczenia dla rynku.
+
+Zasady:
+- Nazwa tematu ma zawierać podmiot (spółka, indeks, instytucja) oraz zjawisko (np. „WIG20 spadki”, „podwyżka stóp NBP”) i mieścić się w maksymalnie 3 słowach.
+- Łącz publikacje o tym samym zdarzeniu - jeden temat = jedno zjawisko gospodarcze.
+- Przykłady referencyjne (nie kopiuj mechanicznie): „wyniki PKO BP”, „fuzja banków niemieckich”, „inflacja CPI Polska”.
+- Unikaj pustych haseł („gospodarka rośnie”) - zawsze wskaż, kto/co jest bohaterem i co się dzieje.
+- Przy zbliżonych sformułowaniach wybierz najbardziej kanoniczną nazwę (podmiot + zjawisko). Kolejny etap dopasuje ją do historii trendów.
+- Usuń puste słowa typu: dane, wyniki finansowe ogółem, informacje, wydarzenia, sytuacja, raport zewnętrzny – zamiast nich wskazuj konkretną akcję (np. „PKO BP wyniki” zamiast „wyniki finansowe”).
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „RPP decyzja” → biznes (monetarna polityka państwowa)
+- „KNF kara bank” → biznes (nadzór finansowy)
+- „GPW debiut spółki” → biznes (rynek kapitałowy)
+- „raport CSRD” → biznes (raportowanie regulacyjne)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

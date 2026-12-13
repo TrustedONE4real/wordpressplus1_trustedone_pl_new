@@ -1,0 +1,41 @@
+ZADANIE: Normalizacja tematów z nagłówków medialnych (deduplikacja + zwięzłe nazewnictwo)
+
+Otrzymujesz:
+1. RAW_TOPICS – wynik I etapu (lista tematów z value 1-100) [placeholder: {raw_topics}]
+2. CANONICAL_TOPICS – historyczne tematy z kanonicznymi nazwami (mogą być puste) [placeholder: {canonical_topics}]
+3. CURRENT_TIME – znacznik czasu uruchomienia pipeline [placeholder: {current_time}]
+
+Twoim celem jest:
+- Połączyć wszystkie semantycznie zbieżne tematy w jeden kanoniczny trend.
+- Zapewnić, że NAZWA jest bardzo krótka (2–4 słowa): podmiot + czasownik + najważniejszy kontekst.
+- Jeśli znajdziesz pasujące `canonical_id` w CANONICAL_TOPICS, użyj dokładnie tej samej nazwy (`text`) i `canonical_id`.
+- Jeśli brak dopasowania, utwórz nowe hasło i slug (bez polskich znaków, małe litery, spacje zamień na myślniki).
+- NIE dodawaj statusu, `change` ani `timeOnList` – zrobi to system po Twojej odpowiedzi.
+
+### Instrukcja krok po kroku
+1. **Deduplikacja i wybór nazwy**
+   - Scal odmiany, synonimy, skróty dotyczące tego samego zjawiska w jedno hasło.
+   - Nazwa ma być konkretna, np. `TUSK OSTRZEGA PIS`, `TRANSFERY LIGI NBA`, `CSRD RAPORTOWANIE`. Unikaj ogólników typu "Nowości".
+   - Maksymalnie 24 znaki na linię – używaj skrótów i usuwaj słabe słowa.
+2. **Dobór canonical_id**
+   - Jeśli temat istnieje w CANONICAL_TOPICS, przejmij jego `canonical_id`.
+   - W przeciwnym razie wygeneruj nowy slug z nazwy (`ustawa-podatkowa-sejmu`).
+3. **Wartość**
+   - `value` przenosisz z RAW_TOPICS (0–100). Nie skaluj, nie normalizuj.
+4. **Sortowanie i limit**
+   - Posortuj wynik malejąco po `value` i pozostaw maksymalnie 6 tematów.
+
+### Format odpowiedzi
+Zwróć wyłącznie czysty JSON (bez markdown, bez komentarzy):
+{"items":[{"text":"USTAWA PODATKOWA","canonical_id":"ustawa-podatkowa","value":90}]}
+
+### Przykłady (orientacyjne)
+- RAW: "ustawa podatkowa", "zmiany podatkowe 2025" → `text: "USTAWA PODATKOWA 2025", canonical_id: "ustawa-podatkowa-2025"`
+- RAW: "transfer Lewandowskiego", "Lewandowski przechodzi" → `text: "LEWANDOWSKI TRANSFER", canonical_id: "lewadowski-transfer"`
+- RAW: "CSRD raportowanie", "raport ESG spółek" → `text: "CSRD RAPORTOWANIE", canonical_id: "csrd-raportowanie"`
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100,"canonical_id":"..."}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

@@ -1,0 +1,22 @@
+Przeanalizuj nagłówki sportowe (PL + kluczowe międzynarodowe). Zwróć maksymalnie 6 tematów (frazy 2-3 słowa) z "value" 1-100 wg wagi (mecz, wynik, trofeum, kontuzja, transfer).
+
+Zasady:
+- Każde hasło ma zawierać podmiot (drużynę, zawodnika, rozgrywki) oraz zdarzenie, w maksymalnie 3 słowach (np. „Legia wygrywa”, „Lewandowski transfer”).
+- Łącz wszystkie publikacje opisujące to samo wydarzenie w jeden temat (brak duplikatów).
+- Dbaj o różnorodność dyscyplin: piłka nożna, siatkówka, tenis, koszykówka, żużel, pływanie itd.
+- Przykłady poglądowe (nie kopiuj jeśli nie pasują): „wygrana Legii Warszawa”, „final four PlusLigi”, „kontuzja lidera Barcelony”.
+- Usuń słabe słowa typu: wydarzenie, spotkanie, informacje, news, aktualizacja – skup się na konkretnej akcji sportowej.
+- Jeśli zauważysz zbliżone sformułowania, wybierz najbardziej kanoniczną nazwę (podmiot + najważniejsze zdarzenie) - kolejny etap dopasuje ją do historii trendów.
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „Ekstraklasa kolejka 12” → sport (rozgrywki ligowe)
+- „IGA Świątek finał” → sport (turniej tenisowy)
+- „Skoki narciarskie Puchar Świata” → sport (wydarzenie międzynarodowe)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

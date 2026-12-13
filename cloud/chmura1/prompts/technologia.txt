@@ -1,0 +1,23 @@
+Przeanalizuj nagłówki technologiczne (AI/ML, cyberbezpieczeństwo, software, hardware, regulacje cyfrowe). Zwróć maksymalnie 6 tematów (frazy 2-3 słowa) z "value" 1-100.
+
+Zasady:
+- Hasło musi zawierać nazwę produktu/firmy/technologii (podmiot) i kontekst w maksymalnie 3 słowach (np. „iPhone 16 premiera”, „wyciek Microsoftu”).
+- Łącz wszystkie publikacje o tym samym zjawisku w jeden temat (brak duplikatów).
+- Unikaj ogólników („nowa technologia”) - bądź konkretny i nazwij podmiot.
+- Przykłady orientacyjne: „regulacje AI UE”, „wyciek danych xBanku”, „premiera laptopów Lenovo”. To tylko inspiracje - używaj ich wyłącznie, jeśli pasują do danych.
+- Usuń słabe słowa typu: informacje, aktualizacja, dane, sytuacja, wydarzenie – zamiast tego nazwij konkretną nowość lub incydent.
+- Jeśli podobne tematy różnią się jedynie szczegółem, wybierz najbardziej kanoniczną nazwę (podmiot + akcja). Kolejny etap dopasuje ją do listy trendów.
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „premiera iPhone 16” → technologia (sprzęt konsumencki)
+- „aktualizacja Windows bezpieczeństwo” → technologia (patch security)
+- „wyciek danych banku X” → technologia (incydent cyber)
+- „sztuczna inteligencja regulacje UE AI Act” → technologia (regulacje cyfrowe)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

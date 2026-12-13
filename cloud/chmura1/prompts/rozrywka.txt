@@ -1,0 +1,22 @@
+Przeanalizuj nagłówki rozrywkowe (film, serial, muzyka, festiwale, box office). Zwróć maksymalnie 6 tematów (frazy 2-3 słowa) z "value" 1-100 wg rozgłosu i znaczenia.
+
+Zasady:
+- Każde hasło musi wskazywać podmiot (tytuł produkcji, artystę, festiwal) oraz akcję w maksymalnie 3 słowach („premiera”, „trasa koncertowa”, „rekord box office”).
+- Łącz wszystkie publikacje o tym samym wydarzeniu - jeden temat = jedno zjawisko.
+- Przykłady orientacyjne: „premiera serialu Barwy Szczęścia”, „trasa koncertowa Dawida Podsiadły”, „rekord box office Furiosa”. Traktuj je wyłącznie jako wskazówki.
+- Usuń słabe słowa: wydarzenie, informacje, news, aktualizacja – opisuj konkretny ruch w kulturze/rozrywce.
+- Unikaj czystych plotek - koncentruj się na oficjalnych ogłoszeniach, premierach, nagrodach, wynikach.
+- Twórz spójne, kanoniczne nazwy; kolejny etap użyje ich do śledzenia trendów w czasie.
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „Netflix nowy serial” → rozrywka (premiera streamingowa)
+- „Open'er line-up” → rozrywka (festiwal muzyczny)
+- „Oscar dla filmu X” → rozrywka (nagrody branżowe)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

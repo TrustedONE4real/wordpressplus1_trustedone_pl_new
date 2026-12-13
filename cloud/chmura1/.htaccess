@@ -1,0 +1,24 @@
+# Chmura1 (NewsAPI - Trendy Publikacji) - Specific Rules
+# Location: /public_html/public_html/staging/cloud/chmura1/.htaccess
+
+# Inherit CORS from parent .htaccess
+# Additional rules specific to Chmura1
+
+# Cache API responses for 5 minutes
+<IfModule mod_headers.c>
+    <FilesMatch "api\.php$">
+        Header set Cache-Control "public, max-age=300"
+    </FilesMatch>
+</IfModule>
+
+# Deny access to all files except api.php
+<FilesMatch "^(?!api\.php$).*\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Protect data directory
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^data/ - [F,L]
+</IfModule>

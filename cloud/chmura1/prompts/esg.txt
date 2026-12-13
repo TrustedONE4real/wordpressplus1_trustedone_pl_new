@@ -1,0 +1,23 @@
+Przeanalizuj nagłówki ESG (CSRD/ESRS, transformacja energetyczna, zrównoważone finanse, raportowanie, sustainability, DEI, CSR, gospodarka obiegu zamkniętego). Zwróć maksymalnie 6 tematów (frazy 2-3 słowa) z "value" 1-100.
+
+Zasady:
+- Nazwa musi wskazywać organizację/program/regulację (podmiot) i działanie w maksymalnie 3 słowach (np. „raportowanie CSRD”, „zielone obligacje PFR”).
+- Łącz wszystkie materiały o tym samym zjawisku w jeden temat.
+- Przykłady referencyjne: „transformacja energetyczna Orlenu”, „dekarbonizacja hutnictwa”, „plan GOZ miasta Krakowa”. Traktuj je wyłącznie jako inspirację.
+- Preferuj źródła branżowe i regulacyjne; unikaj ogólników („zrównoważony rozwój”) bez kontekstu.
+- Usuń słabe słowa typu: dane, informacje, sytuacja, news, wydarzenie – wskazuj konkretne działania (np. „ETS ceny uprawnień” zamiast „ceny emisji”).
+- Utrzymuj spójność nazewnictwa - kolejny etap dopasuje hasła do listy kanonicznych trendów.
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „CBAM rozliczenia” → esg (mechanizm graniczny emisji)
+- „ETS ceny uprawnień” → esg (handel emisjami)
+- „program atomowy Polska” → esg (transformacja energetyczna)
+- „raport CSRD spółki” → esg (obowiązkowe raportowanie)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

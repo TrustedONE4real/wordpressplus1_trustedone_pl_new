@@ -1,0 +1,22 @@
+Przeanalizuj nagłówki o celebrytach, skupiając się na wątkach zawodowych (premiery, projekty, kontrakty, nagrody, oficjalne oświadczenia). Zwróć maksymalnie 6 tematów (frazy 2-3 słowa) z "value" 1-100.
+
+Zasady:
+- Hasło powinno zawierać nazwisko/pseudonim artysty (podmiot) oraz zdarzenie w maksymalnie 3 słowach („nowy singiel”, „rola w serialu”, „kontrakt reklamowy”).
+- Łącz publikacje o tym samym wydarzeniu w jeden temat - unikaj duplikatów.
+- Pomijaj typowo plotkarskie wątki bez znaczenia zawodowego.
+- Przykłady orientacyjne: „premiera filmu Muchy”, „koncert Dody w Gdańsku”, „kampania reklamowa Żebrowskiego”. Traktuj je wyłącznie jako wzory.
+- Usuń puste słowa typu: wydarzenie, informacje, news, sytuacja, doniesienia – pokaż konkretną aktywność gwiazdy.
+- Zachowaj spójne nazewnictwo (podmiot + wydarzenie), aby kolejny etap mógł dopasować temat do historii trendów.
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „Mata nowy singiel” → celebryci (wydarzenie zawodowe artysty)
+- „Lewandowscy gala charytatywna” → celebryci (wydarzenie lifestyle)
+- „Anna Mucha proces” → celebryci (sprawy medialne osoby publicznej)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

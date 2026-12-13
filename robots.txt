@@ -1,0 +1,20 @@
+# robots.txt for trustedone.pl (Production)
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+
+# Disallow admin areas
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/cache/
+
+# Disallow blog-rss backend (no need to index)
+Disallow: /blog-rss/
+
+# Allow cloud frontend
+Allow: /cloud/
+
+# Sitemap location (if available)
+# Sitemap: https://trustedone.pl/sitemap.xml

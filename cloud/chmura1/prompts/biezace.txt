@@ -1,0 +1,24 @@
+Przeanalizuj polskie nagłówki dnia (różne dziedziny). Zwróć maksymalnie 6 syntetycznych tematów jako frazy 2-3 słowa, każdy z polem "value" (1-100, 100 = dziś najważniejszy w PL).
+
+Zasady:
+- Podmiot MUSI znaleźć się w haśle (np. „protest rolników”, a nie samo „protest”).
+- Frazy krótkie (2-3 słowa), bez znaków interpunkcyjnych na końcu.
+- Frazy KRÓTKIE (max 3 słowa) w formie „podmiot + czynność + kluczowy kontekst”.
+- Łącz wszystkie warianty opisujące to samo wydarzenie w jeden temat (jedno hasło = jedno zjawisko).
+- Usuwaj słabe słowa typu: dane, informacje, wydarzenia, news, sytuacja, nowości, aktualizacja.
+- Unikaj clickbaitów i pojedynczych incydentów o lokalnym zasięgu.
+- To tylko przykłady referencyjne (nie kopiuj ich jeśli nie pasują do danych): „ustawa budżetowa”, „protest rolników”, „rekonstrukcja rządu”.
+- Jeżeli widzisz podobne nagłówki, przygotuj jedną, możliwie kanoniczną nazwę (podmiot + zdarzenie) - kolejny etap będzie starał się dopasować ją do istniejącej listy trendów.
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „alert RCB” → biezace (wydarzenia bezpieczeństwa)
+- „nagły atak zimy” → biezace (pogoda ekstremalna)
+- „awaria sieci energetycznej” → biezace (kryzys infrastrukturalny)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).

@@ -1,0 +1,19 @@
+# CRITICAL: Never commit real credentials!
+config/credentials.php
+
+# Generated data files
+data/*.json
+data/*.xml
+
+# Logs
+logs/*.log
+logs/*.txt
+
+# Temp files
+*.tmp
+*.cache
+
+# IDE
+.DS_Store
+.vscode/
+*.swp

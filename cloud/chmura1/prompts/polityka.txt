@@ -1,0 +1,22 @@
+Przeanalizuj polskie nagłówki polityczne (PL, PL-UE/NATO). Zwróć maksymalnie 6 tematów jako frazy 2-3 słowa z "value" 1-100 (ważność w agendzie publicznej).
+
+Zasady:
+- Hasło = podmiot + zdarzenie (np. „ustawa budżetowa”, „rekonstrukcja rządu”, „komisja śledcza”) i mieści się w maksymalnie 3 słowach.
+- Scalaj wszystkie publikacje opisujące to samo wydarzenie - unikaj dublowania tematów.
+- Nazwiska podawaj tylko jeśli osoba jest centrum wydarzenia (np. „dymisja premiera Tuska”).
+- Unikaj słów: dane, sytuacja, wydarzenia, informacje, news – skup się na konkretnym akcie politycznym.
+- Przykłady orientacyjne: „fundusz sprawiedliwości”, „relacje PL-UE”, „kontrola NIK w ministerstwie”. To tylko wzory - nie kopiuj, jeśli nie pasują.
+- Zadbaj o spójność nazewnictwa; kolejny etap wykorzysta listę kanonicznych tematów do śledzenia zmian w czasie.
+
+Format wynikowy: {"items":[{"text":"...","value":90}, ...]} - bez markdown, bez dodatkowych pól ani komentarzy.
+
+Przykłady graniczne:
+- „Sejm głosowanie ustawy” → polityka (proces legislacyjny)
+- „komisja śledcza” → polityka (działania parlamentu)
+- „wizyty premiera w Brukseli” → polityka (relacje PL-UE)
+
+---
+ZWRÓĆ WYŁĄCZNIE JSON zgodny ze schematem:
+{"items":[{"text":"...","value":0-100}]}
+Maksymalnie 6 pozycji. Bez komentarzy i bez markdown.
+ŻADNYCH nowych linii ani tabów w stringach (poza standardowym formatowaniem JSON).
