@@ -115,6 +115,44 @@ html:has(.t1-home){scroll-padding-top:124px;scroll-behavior:smooth}
 .t1-footer__logo{display:inline-block;margin-bottom:16px}
 .t1-footer__logo img{height:80px;width:auto}
 
+/* Podstrona chmury trendów */
+.t1-cloud-intro{background:var(--t1-tint);padding:88px 0 72px}
+.t1-cloud-intro h1{font-size:clamp(36px,4.6vw,54px);line-height:1.08;margin-bottom:20px;max-width:20ch}
+.t1-cloud-intro .t1-lead{margin-bottom:32px!important}
+.t1-switch{display:inline-flex;gap:4px;padding:4px;background:#fff;border:1px solid var(--t1-line);border-radius:999px}
+.t1-switch a{display:inline-flex;align-items:center;min-height:40px;padding:0 20px;border-radius:999px;font-size:15px;font-weight:500;color:var(--t1-mut);text-decoration:none}
+.t1-switch a[aria-current=page]{background:var(--t1-ink);color:#fff}
+.t1-section--tight{padding-top:64px}
+.t1-section--tight .t1-tabs{margin:0 0 32px}
+.t1-cloud{border:1px solid var(--t1-line);border-radius:6px;padding:48px 40px 24px;background:#fff}
+.t1-cloud__words{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:10px 28px;min-height:220px;align-content:center;text-align:center}
+.t1-word{font-family:var(--t1-serif);font-weight:500;line-height:1.15;font-size:calc(18px + var(--k,.5) * 34px);color:var(--t1-mut)}
+.t1-word.is-new{color:var(--t1-acc)}
+.t1-word.is-rising{color:#2f6f87}
+.t1-word.is-stable{color:var(--t1-ink)}
+.t1-word.is-falling{color:#9bb0b8}
+.t1-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;margin:32px 0 0;padding:16px 0 0;border-top:1px solid var(--t1-line);list-style:none;font-size:13px}
+.t1-legend li{display:flex;align-items:center;gap:8px;margin:0}
+.t1-legend li::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.t1-legend .is-new{color:var(--t1-acc)}.t1-legend .is-rising{color:#2f6f87}.t1-legend .is-stable{color:var(--t1-ink)}.t1-legend .is-falling{color:#9bb0b8}
+.t1-home .t1-cloud__h{font-size:clamp(24px,2.6vw,30px);margin:64px 0 16px}
+.t1-rank{margin:0;padding:0;list-style:none;counter-reset:t1r;columns:2;column-gap:72px}
+.t1-rank li{counter-increment:t1r;break-inside:avoid;display:flex;gap:16px;align-items:baseline;padding:12px 0;margin:0;border-bottom:1px solid var(--t1-line);color:var(--t1-ink);font-size:16px}
+.t1-rank li::before{content:counter(t1r);color:#9bb7c3;width:1.6em;flex:none}
+.t1-rank__t{flex:1}
+.t1-rank__m{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font-size:13px;color:var(--t1-mut);white-space:nowrap}
+.t1-rank__m i{font-style:normal}
+.t1-rank__m i.is-new,.t1-rank__m i.is-rising{color:var(--t1-acc)}
+.t1-section--alt .t1-note{margin-top:40px!important;max-width:80ch}
+@media (max-width:860px){
+  .t1-cloud-intro{padding:56px 0 48px}
+  .t1-cloud{padding:32px 16px 16px}
+  .t1-cloud__words{gap:6px 18px;min-height:160px}
+  .t1-word{font-size:calc(16px + var(--k,.5) * 18px)}
+  .t1-rank{columns:1}
+  .t1-section--tight{padding-top:40px}
+}
+
 /* Tablet i telefon */
 @media (max-width:860px){
   .t1-header__inner{height:84px}

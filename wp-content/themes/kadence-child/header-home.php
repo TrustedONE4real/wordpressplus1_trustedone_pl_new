@@ -30,7 +30,7 @@ $logo_src = home_url('/wp-content/uploads/redesign-images/logo/trustedone-logo-n
         </a>
         <nav class="t1-nav" id="t1-nav" aria-label="<?php echo esc_attr($c['menu_label'] ?? 'Menu'); ?>" data-t1-nav>
             <?php foreach ($c['nav'] ?? [] as $item) : ?>
-                <a href="#<?php echo esc_attr($item['anchor']); ?>"><?php echo t1_t($item['label']); ?></a>
+                <a href="<?php echo esc_url((is_front_page() ? '' : $home_url) . '#' . $item['anchor']); ?>"><?php echo t1_t($item['label']); ?></a>
             <?php endforeach; ?>
         </nav>
         <div class="t1-header__actions">
