@@ -47,7 +47,7 @@ html:has(.t1-home){scroll-padding-top:100px;scroll-behavior:smooth}
 
 /* Hero */
 .t1-hero{background:var(--t1-tint);position:relative;overflow:hidden;padding:120px 0 136px}
-.t1-hero__spiro{position:absolute;right:-80px;top:50%;transform:translateY(-50%);width:min(620px,58%);height:auto;pointer-events:none}
+.t1-hero__spiro{position:absolute;right:max(24px,calc((100% - 1100px) / 2 + 24px));top:50%;transform:translateY(-50%);width:min(500px,44%,calc(100% - 64px));height:auto;max-height:calc(100% - 48px);aspect-ratio:1;pointer-events:none}
 .t1-hero__inner{position:relative;z-index:2}
 .t1-kicker{font-size:15px;margin:0 0 18px!important}
 .t1-hero h1{font-size:clamp(40px,5.6vw,64px);line-height:1.04;max-width:13ch;margin-bottom:24px}
@@ -130,7 +130,7 @@ html:has(.t1-home){scroll-padding-top:100px;scroll-behavior:smooth}
   .t1-team{gap:32px}
   .t1-team__photo{max-width:240px}
   .t1-hero{padding:72px 0 88px}
-  .t1-hero__spiro{opacity:.35;width:110%;right:-45%}
+  .t1-hero__spiro{opacity:.3;width:min(420px,calc(100% - 48px));right:24px}
   .t1-lead{font-size:18px}
   .t1-contact{padding:88px 0}
   .t1-footer__inner{grid-template-columns:1fr}
