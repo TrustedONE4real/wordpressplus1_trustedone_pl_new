@@ -13,7 +13,7 @@ $f = $c['footer'] ?? [];
 <footer class="t1-footer">
     <div class="t1-wrap t1-footer__inner">
         <div>
-            <p class="t1-footer__brand">TrustedONE</p>
+            <a class="t1-footer__logo" href="<?php echo esc_url(t1_home_lang() === 'en' ? home_url('/en/home_en/') : home_url('/')); ?>"><img src="<?php echo esc_url(home_url('/wp-content/uploads/redesign-images/logo/trustedone-logo-no-padding.svg')); ?>" alt="TrustedONE" width="310" height="154" loading="lazy" decoding="async"></a>
             <p><a href="mailto:<?php echo esc_attr($c['contact']['email'] ?? ''); ?>"><?php echo esc_html($c['contact']['email'] ?? ''); ?></a></p>
             <p><a href="<?php echo esc_url(home_url($f['privacy_url'] ?? '/polityka-prywatnosci/')); ?>"><?php echo esc_html($f['privacy_label'] ?? ''); ?></a></p>
         </div>

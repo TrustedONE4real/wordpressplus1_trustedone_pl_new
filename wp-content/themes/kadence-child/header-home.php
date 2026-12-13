@@ -26,7 +26,7 @@ $logo_src = home_url('/wp-content/uploads/redesign-images/logo/trustedone-logo-n
 <header class="t1-header" data-t1-header>
     <div class="t1-wrap t1-header__inner">
         <a class="t1-logo" href="<?php echo esc_url($home_url); ?>" aria-label="TrustedONE">
-            <img src="<?php echo esc_url($logo_src); ?>" alt="TrustedONE" width="300" height="149">
+            <img src="<?php echo esc_url($logo_src); ?>" alt="TrustedONE" width="310" height="154">
         </a>
         <nav class="t1-nav" id="t1-nav" aria-label="<?php echo esc_attr($c['menu_label'] ?? 'Menu'); ?>" data-t1-nav>
             <?php foreach ($c['nav'] ?? [] as $item) : ?>
