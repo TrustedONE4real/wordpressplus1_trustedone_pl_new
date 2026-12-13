@@ -2228,3 +2228,8 @@ if (!function_exists('kadence_child_get_todays_holiday')) {
         return $lang === 'en' ? ['Today is your day!'] : ['Dzisiaj jest Twoje święto!'];
     }
 }
+
+/**
+ * Strona główna, wersja 2026 (treści, zasoby, SEO).
+ */
+require_once get_stylesheet_directory() . '/inc/home-2026.php';
