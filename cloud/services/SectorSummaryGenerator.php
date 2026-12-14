@@ -88,9 +88,10 @@ final class SectorSummaryGenerator
         $prompt = "Branża: {$names['pl']}.\n"
             . 'Tematy w polskich mediach: ' . ($media ? implode('; ', $media) : 'brak') . ".\n"
             . 'Zapytania w Google w Polsce: ' . ($search ? implode('; ', $search) : 'brak') . ".\n\n"
-            . "Napisz komentarz do tych trendów dla czytelnika strony agencji PR: dwa zdania, razem najwyżej 45 słów.\n"
-            . "Zasady: prosty, neutralny język; nazwij 2–3 konkretne tematy z listy; bez wykrzykników, bez przymiotników oceniających, "
-            . "bez słów o procentach, wynikach i statusach; nie wymyślaj faktów spoza listy; pomiń tematy, które nie pasują do branży.\n"
+            . "Napisz dwa krótkie zdania, razem najwyżej 40 słów: pierwsze o tym, jakie tematy z tej branży są w mediach, drugie o tym, czego ludzie szukają w Google.\n"
+            . "Zasady: tylko fakty z listy, nazwij 2–3 konkretne tematy; prosty, neutralny język; pomiń tematy, które nie pasują do branży; "
+            . "bez ocen, wniosków i rad; nie używaj słów: dynamiczny, kluczowy, istotny, ważny, warto, rosnąca potrzeba, wskazuje na, w kontekście; "
+            . "bez wykrzykników; nie pisz o procentach, wynikach i statusach.\n"
             . "Zwróć JSON: {\"pl\": \"komentarz po polsku\", \"en\": \"ten sam komentarz po angielsku (British English)\"}.";
 
         $payload = [
