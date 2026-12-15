@@ -8,12 +8,12 @@ return [
     'pl' => [
         'seo' => [
             'title'       => 'Agencja PR i doradztwo komunikacyjne, Warszawa | TrustedONE',
-            'description' => 'TrustedONE to agencja PR z Warszawy. Strategia komunikacji, media relations i komunikacja kryzysowa. Każdy projekt prowadzi partner z 25-letnim doświadczeniem.',
+            'description' => 'TrustedONE to agencja PR z Warszawy. Strategia komunikacji, media relations i komunikacja kryzysowa. Każdy projekt prowadzi osobiście Bartosz Lewicki, 25 lat w mediach i PR.',
         ],
         'nav' => [
             ['label' => 'Usługi', 'anchor' => 'uslugi'],
             ['label' => 'Doświadczenie', 'anchor' => 'projekty'],
-            ['label' => 'Zespół', 'anchor' => 'zespol'],
+            ['label' => 'O mnie', 'anchor' => 'zespol'],
             ['label' => 'Trendy', 'anchor' => 'trendy'],
             ['label' => 'Kontakt', 'anchor' => 'kontakt'],
         ],
@@ -22,7 +22,7 @@ return [
         'hero' => [
             'kicker'      => 'TrustedONE · Warszawa',
             'title'       => 'Agencja PR i doradztwo komunikacyjne',
-            'description' => 'Strategia komunikacji, media relations i komunikacja kryzysowa dla firm i instytucji. Każdy projekt prowadzi partner z 25-letnim doświadczeniem w mediach i PR.',
+            'description' => 'Strategia komunikacji, media relations i komunikacja kryzysowa dla firm i instytucji. Każdy projekt prowadzę osobiście. W mediach i PR pracuję od 25 lat.',
             'cta'         => 'Porozmawiajmy',
         ],
         'services' => [
@@ -32,14 +32,19 @@ return [
                 ['icon' => 'rozmowa', 'title' => 'Media relations', 'text' => 'Relacje z dziennikarzami, informacje prasowe, przygotowanie rzeczników i szkolenia medialne.'],
                 ['icon' => 'komunikacja-kryzysowa', 'title' => 'Komunikacja kryzysowa', 'text' => 'Plany na wypadek kryzysu, szkolenia zespołów i wsparcie w trakcie kryzysu.'],
                 ['icon' => 'efektywna-komunikacja-wspierajaca-zrownowazony-rozwoj', 'title' => 'Branże regulowane i ESG', 'text' => 'Komunikacja w finansach, ubezpieczeniach, energetyce i gospodarce odpadowej. Raporty ESG, monitoring mediów i analizy.'],
+                ['icon' => 'monitoring', 'title' => 'Kontrola jakości komunikacji', 'text' => 'Sprawdzam materiały przed publikacją, także te przygotowane z pomocą AI: zgodność ze źródłami, zrozumiałość dla odbiorcy, ryzyko nieporozumień i spójność z wcześniejszymi komunikatami. Dostajesz listę poprawek z uzasadnieniem.'],
             ],
         ],
         'approach' => [
-            'title' => 'Jak pracujemy',
+            'title' => 'Jak pracuję',
+            'heading' => 'Wiedza ekspercka zamieniona w system działania',
+            'lead' => 'Treści napisane przez AI są tanie i jest ich coraz więcej. Rośnie przez to wartość sprawdzenia, czy komunikat jest prawdziwy, zrozumiały i bezpieczny dla firmy. Doświadczenie z 25 lat pracy w mediach i komunikacji zamieniam w kryteria i procedury, które działają także pod presją czasu.',
+            'anim_label' => 'Animacja: strumień treści przechodzi przez trzy bramki kontroli jakości.',
+            'gates' => ['źródła', 'zrozumiałość', 'ryzyko'],
             'items' => [
-                ['icon' => 'odpowiedzialnosc', 'title' => 'Projekt prowadzi partner', 'text' => 'Ta sama osoba odpowiada za projekt od pierwszego spotkania do raportu końcowego.'],
-                ['icon' => 'zaufanie', 'title' => 'Cele ustalamy na starcie', 'text' => 'Zaczynamy od oczekiwań i mierników, potem regularnie raportujemy wyniki.'],
-                ['icon' => 'wspolpraca', 'title' => 'Zespół dobrany do zadania', 'text' => 'Do projektu dołączają eksperci branżowi, trenerzy medialni i analitycy danych.'],
+                ['title' => 'Najpierw mechanizm', 'text' => 'Zaczynam od tego, jak działa sytuacja: kto decyduje, czego się obawia, od czego zależy wynik. Dopiero potem powstaje przekaz.'],
+                ['title' => 'Kryteria i test', 'text' => 'Każdy materiał ma sprawdzalne kryteria: zgodność ze źródłami, zrozumiałość dla odbiorcy, ryzyko nieporozumienia. Decyzje, które da się cofnąć, sprawdzam w praktyce.'],
+                ['title' => 'Kto pisze, ten nie ocenia', 'text' => 'Tworzenie i ocena są rozdzielone. Fakty, twierdzenia źródeł, wnioski i hipotezy oznaczam osobno, więc wiesz, na czym opiera się każda rekomendacja.'],
             ],
         ],
         'projects' => [
@@ -52,18 +57,18 @@ return [
                 ['name' => 'Dostawca płatności bezgotówkowych', 'text' => 'Komunikacja korzyści dla firm i konsumentów.'],
                 ['name' => 'Nowa marka ubezpieczeniowa', 'text' => 'Wsparcie przy wejściu na rynek polski.'],
             ],
-            'note' => 'Nazwy części klientów pomijamy ze względu na poufność.',
+            'note' => 'Nazwy części klientów pomijam ze względu na poufność.',
         ],
         'team' => [
             'title' => 'Kto prowadzi projekty',
             'name'  => 'Bartosz Lewicki',
-            'role'  => 'Partner i współzałożyciel TrustedONE',
-            'bio'   => 'Od 25 lat pracuje w mediach, PR i komunikacji korporacyjnej. Zaczynał w TVN, TVP i RMF FM, potem kierował komunikacją w OneMulti i Grupie ENERIS. Specjalizuje się w komunikacji kryzysowej, strategii i relacjach z mediami. Laureat Golden IPRA Award 2024 za kampanię społeczną „To Twój Wybór”.',
+            'role'  => 'Założyciel TrustedONE',
+            'bio'   => 'Projekty TrustedONE prowadzę osobiście, od diagnozy przez strategię i teksty po kontrolę jakości. Od 25 lat pracuję w mediach, PR i komunikacji korporacyjnej. Zaczynałem w TVN, TVP i RMF FM, potem kierowałem komunikacją w OneMulti i Grupie ENERIS. Specjalizuję się w komunikacji kryzysowej, strategii i relacjach z mediami. W 2024 roku otrzymałem Golden IPRA Award za kampanię społeczną „To Twój Wybór”.',
             'photo_desktop' => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_720.webp',
             'photo_mobile'  => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_500.webp',
         ],
         'trends' => [
-            'title' => 'Trendy w naszych branżach',
+            'title' => 'Trendy w branżach, w których pracuję',
             'tabs'  => [
                 'biznes'      => 'Biznes i finanse',
                 'esg'         => 'ESG i energia',
@@ -144,24 +149,24 @@ return [
             ],
             'disclaimer' => 'Dane pochodzą od firm trzecich i są porządkowane przez model AI, dlatego mogą zawierać błędy. Traktuj zestawienie jako punkt wyjścia do własnej weryfikacji.',
             'cta_title' => 'Monitoring trendów dla Twojej branży',
-            'cta_text'  => 'Przygotowujemy monitoring mediów i analizy trendów dopasowane do branży i interesariuszy.',
+            'cta_text'  => 'Przygotowuję monitoring mediów i analizy trendów dopasowane do branży i interesariuszy.',
         ],
         'footer' => [
             'privacy_label' => 'Polityka prywatności',
             'privacy_url'   => '/polityka-prywatnosci/',
-            'ai_note' => 'Stronę zaprojektowaliśmy i zakodowaliśmy z pomocą narzędzi AI: Claude Code, OpenAI Codex i Google Gemini. Traktujemy je jak część warsztatu i pomagamy klientom wdrażać je w komunikacji.',
+            'ai_note' => 'Stronę zaprojektowałem i zakodowałem z pomocą narzędzi AI: Claude Code, OpenAI Codex i Google Gemini. Traktuję je jak część warsztatu i pomagam klientom wdrażać je w komunikacji.',
         ],
     ],
 
     'en' => [
         'seo' => [
             'title'       => 'PR agency and communications consultancy in Warsaw | TrustedONE',
-            'description' => 'TrustedONE is a PR agency in Warsaw, Poland. Communications strategy, media relations and crisis communications. Every project is led by a partner with 25 years of experience.',
+            'description' => 'TrustedONE is a PR agency in Warsaw, Poland. Communications strategy, media relations and crisis communications. Every project is led personally by Bartosz Lewicki, with 25 years in media and PR.',
         ],
         'nav' => [
             ['label' => 'Services', 'anchor' => 'uslugi'],
             ['label' => 'Experience', 'anchor' => 'projekty'],
-            ['label' => 'Team', 'anchor' => 'zespol'],
+            ['label' => 'About', 'anchor' => 'zespol'],
             ['label' => 'Trends', 'anchor' => 'trendy'],
             ['label' => 'Contact', 'anchor' => 'kontakt'],
         ],
@@ -170,7 +175,7 @@ return [
         'hero' => [
             'kicker'      => 'TrustedONE · Warsaw',
             'title'       => 'PR agency and communications consultancy in Poland',
-            'description' => 'Communications strategy, media relations and crisis communications for companies and institutions. Every project is led by a partner with 25 years of experience in media and PR.',
+            'description' => 'Communications strategy, media relations and crisis communications for companies and institutions. I lead every project personally and have worked in media and PR for 25 years.',
             'cta'         => "Let's talk",
         ],
         'services' => [
@@ -180,14 +185,19 @@ return [
                 ['icon' => 'rozmowa', 'title' => 'Media relations', 'text' => 'Journalist relations, press releases, spokesperson preparation and media training.'],
                 ['icon' => 'komunikacja-kryzysowa', 'title' => 'Crisis communications', 'text' => 'Crisis plans, team training and support while a crisis unfolds.'],
                 ['icon' => 'efektywna-komunikacja-wspierajaca-zrownowazony-rozwoj', 'title' => 'Regulated sectors and ESG', 'text' => 'Communications in finance, insurance, energy and waste management. ESG reporting, media monitoring and analysis.'],
+                ['icon' => 'monitoring', 'title' => 'Communication quality control', 'text' => 'I review materials before publication, including those prepared with AI: consistency with sources, clarity for the audience, risk of misunderstanding and consistency with earlier statements. You receive a list of corrections with reasons.'],
             ],
         ],
         'approach' => [
-            'title' => 'How we work',
+            'title' => 'How I work',
+            'heading' => 'Expert knowledge turned into a working system',
+            'lead' => 'AI-written content is cheap and there is more of it every month. That makes it more valuable to check whether a message is true, clear and safe for the company. I turn 25 years of experience in media and communications into criteria and procedures that hold up under time pressure.',
+            'anim_label' => 'Animation: a stream of content passes three quality gates.',
+            'gates' => ['sources', 'clarity', 'risk'],
             'items' => [
-                ['icon' => 'odpowiedzialnosc', 'title' => 'A partner leads the project', 'text' => 'One person is responsible from the first meeting to the final report.'],
-                ['icon' => 'zaufanie', 'title' => 'Goals agreed at the start', 'text' => 'We begin with expectations and metrics, then report results regularly.'],
-                ['icon' => 'wspolpraca', 'title' => 'A team built for the task', 'text' => 'Sector experts, media trainers and data analysts join as the project requires.'],
+                ['title' => 'Mechanism first', 'text' => 'I start with how the situation works: who decides, what they are worried about, what the outcome depends on. The message comes after that.'],
+                ['title' => 'Criteria and testing', 'text' => 'Every piece has checkable criteria: consistency with sources, clarity for the audience, risk of misunderstanding. Decisions that can be reversed are tested in practice.'],
+                ['title' => 'The writer is not the reviewer', 'text' => 'Writing and reviewing are kept separate. Facts, source claims, conclusions and hypotheses are marked separately, so you know what each recommendation rests on.'],
             ],
         ],
         'projects' => [
@@ -200,18 +210,18 @@ return [
                 ['name' => 'Cashless payments provider', 'text' => 'Communicating benefits for businesses and consumers.'],
                 ['name' => 'New insurance brand', 'text' => 'Support for its entry into the Polish market.'],
             ],
-            'note' => 'Some client names are withheld for confidentiality.',
+            'note' => 'I withhold some client names for confidentiality.',
         ],
         'team' => [
             'title' => 'Who leads the projects',
             'name'  => 'Bartosz Lewicki',
-            'role'  => 'Partner and co-founder of TrustedONE',
-            'bio'   => 'He has worked in media, PR and corporate communications for 25 years. He started at TVN, TVP and RMF FM, then led communications at OneMulti and ENERIS Group. He specialises in crisis communications, strategy and media relations. Winner of the Golden IPRA Award 2024 for the social campaign "To Twój Wybór" (It\'s Your Choice).',
+            'role'  => 'Founder of TrustedONE',
+            'bio'   => 'I run every TrustedONE project personally, from diagnosis and strategy to writing and quality control. I have worked in media, PR and corporate communications for 25 years. I started at TVN, TVP and RMF FM, then led communications at OneMulti and ENERIS Group. I specialise in crisis communications, strategy and media relations. In 2024 I received the Golden IPRA Award for the social campaign "To Twój Wybór" (It\'s Your Choice).',
             'photo_desktop' => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_720.webp',
             'photo_mobile'  => '/wp-content/uploads/redesign-images/team/bartosz-lewicki-2026_500.webp',
         ],
         'trends' => [
-            'title' => 'Trends in our sectors',
+            'title' => 'Trends in the sectors I work in',
             'tabs'  => [
                 'biznes'      => 'Business and finance',
                 'esg'         => 'ESG and energy',
@@ -232,8 +242,8 @@ return [
             'more_url' => '/chmura/',
         ],
         'contact' => [
-            'title' => 'Tell us about your project',
-            'text'  => 'Write to us about your needs and we will arrange a call.',
+            'title' => 'Tell me about your project',
+            'text'  => 'Write to me about what you need and we will arrange a call.',
             'email' => 'kontakt@trustedone.pl',
             'linkedin' => 'https://www.linkedin.com/in/bartosz-lewicki-pr/',
             'city'  => 'Warsaw, Poland',
@@ -241,7 +251,7 @@ return [
         'footer' => [
             'privacy_label' => 'Privacy policy',
             'privacy_url'   => '/polityka-prywatnosci/',
-            'ai_note' => 'We designed and coded this site with AI tools: Claude Code, OpenAI Codex and Google Gemini. We treat them as part of our toolkit and help clients use them in communications.',
+            'ai_note' => 'I designed and coded this site with AI tools: Claude Code, OpenAI Codex and Google Gemini. I treat them as part of my toolkit and help clients use them in communications.',
         ],
     ],
 ];

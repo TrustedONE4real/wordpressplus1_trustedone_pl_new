@@ -120,6 +120,7 @@ function t1_home_assets(): void {
     }
 
     wp_enqueue_script('t1-spirograph', $uri . '/assets/js/hero-spirograph.js', [], $ver('/assets/js/hero-spirograph.js'), true);
+    wp_enqueue_script('t1-filter', $uri . '/assets/js/quality-filter.js', [], $ver('/assets/js/quality-filter.js'), true);
     wp_enqueue_script('t1-home', $uri . '/assets/js/home.js', [], $ver('/assets/js/home.js'), true);
     wp_script_add_data('t1-spirograph', 'defer', true);
     wp_script_add_data('t1-home', 'defer', true);
