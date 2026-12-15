@@ -177,3 +177,11 @@ html:has(.t1-home){scroll-padding-top:124px;scroll-behavior:smooth}
 }
 @media (max-width:600px){.admin-bar .t1-header{top:0}}
 @media (prefers-reduced-motion:reduce){html:has(.t1-home){scroll-behavior:auto}.t1-home *{transition:none!important}}
+/* Jak pracuję: teza + animacja filtra jakości */
+.t1-method{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;margin-bottom:72px}
+.t1-method__text h3{font-size:clamp(26px,3vw,34px);line-height:1.2;margin-bottom:20px}
+.t1-method__text .t1-lead{margin:0!important;max-width:52ch}
+.t1-method__anim{background:var(--t1-tint);border-radius:6px;overflow:hidden}
+.t1-method__anim canvas{display:block;width:100%;height:auto;aspect-ratio:900/640}
+.t1-method__items h3{font-size:22px;margin-bottom:10px}
+@media (max-width:860px){.t1-method{grid-template-columns:1fr;gap:32px;margin-bottom:48px}}

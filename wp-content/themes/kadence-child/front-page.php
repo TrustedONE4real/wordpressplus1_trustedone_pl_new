@@ -1,7 +1,7 @@
 <?php
 /**
  * Strona główna TrustedONE (wersja 2026).
- * Treści: config/home-2026.php. Style: assets/css/home.css. Skrypty: assets/js/home.js, assets/js/hero-spirograph.js.
+ * Treści: config/home-2026.php. Style: assets/css/home.css. Skrypty: assets/js/home.js, assets/js/hero-spirograph.js, assets/js/quality-filter.js.
  */
 
 if (!defined('ABSPATH')) {
@@ -49,10 +49,18 @@ get_header('home');
     <section class="t1-section t1-section--alt" id="podejscie">
         <div class="t1-wrap">
             <h2><?php echo t1_t($approach['title'] ?? ''); ?></h2>
-            <div class="t1-grid t1-grid--3">
+            <div class="t1-method">
+                <div class="t1-method__text">
+                    <h3><?php echo t1_t($approach['heading'] ?? ''); ?></h3>
+                    <p class="t1-lead"><?php echo t1_t($approach['lead'] ?? ''); ?></p>
+                </div>
+                <div class="t1-method__anim">
+                    <canvas id="t1-filter" width="900" height="640" role="img" aria-label="<?php echo esc_attr($approach['anim_label'] ?? ''); ?>" data-gates="<?php echo esc_attr(wp_json_encode($approach['gates'] ?? [])); ?>"></canvas>
+                </div>
+            </div>
+            <div class="t1-grid t1-grid--3 t1-method__items">
                 <?php foreach ($approach['items'] ?? [] as $item) : ?>
                     <article class="t1-item">
-                        <?php echo t1_home_icon($item['icon'] ?? ''); // phpcs:ignore WordPress.Security.EscapeOutput ?>
                         <h3><?php echo t1_t($item['title']); ?></h3>
                         <p><?php echo t1_t($item['text']); ?></p>
                     </article>
