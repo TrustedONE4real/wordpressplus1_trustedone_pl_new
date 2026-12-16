@@ -8,7 +8,7 @@ return [
     'pl' => [
         'seo' => [
             'title'       => 'Agencja PR i doradztwo komunikacyjne, Warszawa | TrustedONE',
-            'description' => 'TrustedONE to agencja PR z Warszawy. Strategia komunikacji, media relations i komunikacja kryzysowa. Każdy projekt prowadzi osobiście Bartosz Lewicki, 25 lat w mediach i PR.',
+            'description' => 'Agencja PR z Warszawy: strategia komunikacji, media relations, komunikacja kryzysowa i kontrola jakości tekstów. Projekty prowadzi osobiście Bartosz Lewicki.',
         ],
         'nav' => [
             ['label' => 'Usługi', 'anchor' => 'uslugi'],
@@ -32,7 +32,7 @@ return [
                 ['icon' => 'rozmowa', 'title' => 'Media relations', 'text' => 'Relacje z dziennikarzami, informacje prasowe, przygotowanie rzeczników i szkolenia medialne.'],
                 ['icon' => 'komunikacja-kryzysowa', 'title' => 'Komunikacja kryzysowa', 'text' => 'Plany na wypadek kryzysu, szkolenia zespołów i wsparcie w trakcie kryzysu.'],
                 ['icon' => 'efektywna-komunikacja-wspierajaca-zrownowazony-rozwoj', 'title' => 'Branże regulowane i ESG', 'text' => 'Komunikacja w finansach, ubezpieczeniach, energetyce i gospodarce odpadowej. Raporty ESG, monitoring mediów i analizy.'],
-                ['icon' => 'monitoring', 'title' => 'Kontrola jakości komunikacji', 'text' => 'Sprawdzam materiały przed publikacją, także te przygotowane z pomocą AI: zgodność ze źródłami, zrozumiałość dla odbiorcy, ryzyko nieporozumień i spójność z wcześniejszymi komunikatami. Dostajesz listę poprawek z uzasadnieniem.'],
+                ['icon' => 'monitoring', 'title' => 'Kontrola jakości komunikacji', 'text' => 'Sprawdzam materiały przed publikacją, także te przygotowane z pomocą AI: zgodność ze źródłami, zrozumiałość dla odbiorcy, ryzyko nieporozumień i spójność z wcześniejszymi komunikatami. Zrozumiałość mierzę wskaźnikiem FOG-PL i klasą trudności tekstu, dopasowaną do konkretnej grupy odbiorców. Dostajesz listę poprawek z uzasadnieniem.'],
             ],
         ],
         'approach' => [
@@ -161,7 +161,7 @@ return [
     'en' => [
         'seo' => [
             'title'       => 'PR agency and communications consultancy in Warsaw | TrustedONE',
-            'description' => 'TrustedONE is a PR agency in Warsaw, Poland. Communications strategy, media relations and crisis communications. Every project is led personally by Bartosz Lewicki, with 25 years in media and PR.',
+            'description' => 'PR agency in Warsaw, Poland: communications strategy, media relations, crisis communications and content quality control. Projects are led personally by Bartosz Lewicki.',
         ],
         'nav' => [
             ['label' => 'Services', 'anchor' => 'uslugi'],
@@ -185,7 +185,7 @@ return [
                 ['icon' => 'rozmowa', 'title' => 'Media relations', 'text' => 'Journalist relations, press releases, spokesperson preparation and media training.'],
                 ['icon' => 'komunikacja-kryzysowa', 'title' => 'Crisis communications', 'text' => 'Crisis plans, team training and support while a crisis unfolds.'],
                 ['icon' => 'efektywna-komunikacja-wspierajaca-zrownowazony-rozwoj', 'title' => 'Regulated sectors and ESG', 'text' => 'Communications in finance, insurance, energy and waste management. ESG reporting, media monitoring and analysis.'],
-                ['icon' => 'monitoring', 'title' => 'Communication quality control', 'text' => 'I review materials before publication, including those prepared with AI: consistency with sources, clarity for the audience, risk of misunderstanding and consistency with earlier statements. You receive a list of corrections with reasons.'],
+                ['icon' => 'monitoring', 'title' => 'Communication quality control', 'text' => 'I review materials before publication, including those prepared with AI: consistency with sources, clarity for the audience, risk of misunderstanding and consistency with earlier statements. I measure readability with the FOG-PL index and a difficulty grade matched to the target audience. You receive a list of corrections with reasons.'],
             ],
         ],
         'approach' => [
