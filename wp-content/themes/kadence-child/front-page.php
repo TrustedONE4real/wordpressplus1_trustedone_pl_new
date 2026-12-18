@@ -58,14 +58,35 @@ get_header('home');
                     <canvas id="t1-filter" width="900" height="640" role="img" aria-label="<?php echo esc_attr($approach['anim_label'] ?? ''); ?>" data-gates="<?php echo esc_attr(wp_json_encode($approach['gates'] ?? [])); ?>"></canvas>
                 </div>
             </div>
-            <div class="t1-grid t1-grid--3 t1-method__items">
-                <?php foreach ($approach['items'] ?? [] as $item) : ?>
-                    <article class="t1-item">
-                        <h3><?php echo t1_t($item['title']); ?></h3>
-                        <p><?php echo t1_t($item['text']); ?></p>
-                    </article>
-                <?php endforeach; ?>
-            </div>
+            <?php $n = 0; foreach ($approach['groups'] ?? [] as $group) : ?>
+                <div class="t1-method__group">
+                    <h3 class="t1-method__gtitle"><?php echo t1_t($group['title'] ?? ''); ?></h3>
+                    <div class="t1-grid t1-grid--3 t1-method__items">
+                        <?php foreach ($group['items'] ?? [] as $item) : $n++; ?>
+                            <article class="t1-item t1-mitem">
+                                <?php echo t1_method_icon($item['icon'] ?? ''); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+                                <p class="t1-mitem__n"><?php echo esc_html(str_pad((string) $n, 2, '0', STR_PAD_LEFT)); ?></p>
+                                <h4><?php echo t1_t($item['title']); ?></h4>
+                                <p><?php echo t1_t($item['text']); ?></p>
+                            </article>
+                        <?php endforeach; ?>
+                    </div>
+                </div>
+            <?php endforeach; ?>
+            <?php if (!empty($approach['roles'])) : ?>
+                <div class="t1-roles">
+                    <h3><?php echo t1_t($approach['roles_title'] ?? ''); ?></h3>
+                    <?php if (!empty($approach['roles_lead'])) : ?><p class="t1-roles__lead"><?php echo t1_t($approach['roles_lead']); ?></p><?php endif; ?>
+                    <table>
+                        <thead><tr><?php foreach ($approach['roles_head'] ?? [] as $h) : ?><th scope="col"><?php echo t1_t($h); ?></th><?php endforeach; ?></tr></thead>
+                        <tbody>
+                            <?php foreach ($approach['roles'] as $row) : ?>
+                                <tr><th scope="row"><?php echo t1_t($row[0]); ?></th><td><?php echo t1_t($row[1]); ?></td><td><?php echo t1_t($row[2]); ?></td></tr>
+                            <?php endforeach; ?>
+                        </tbody>
+                    </table>
+                </div>
+            <?php endif; ?>
         </div>
     </section>
 

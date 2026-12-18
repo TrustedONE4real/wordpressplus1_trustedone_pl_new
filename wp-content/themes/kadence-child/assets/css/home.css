@@ -183,5 +183,31 @@ html:has(.t1-home){scroll-padding-top:124px;scroll-behavior:smooth}
 .t1-method__text .t1-lead{margin:0!important;max-width:52ch}
 .t1-method__anim{background:var(--t1-tint);border-radius:6px;overflow:hidden}
 .t1-method__anim canvas{display:block;width:100%;height:auto;aspect-ratio:900/640}
-.t1-method__items h3{font-size:22px;margin-bottom:10px}
+
 @media (max-width:860px){.t1-method{grid-template-columns:1fr;gap:32px;margin-bottom:48px}}
+/* Jak pracuję: tabela ról */
+.t1-roles{margin-top:72px}
+.t1-roles h3{font-size:26px;margin-bottom:20px}
+.t1-roles table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.t1-roles th,.t1-roles td{text-align:left;vertical-align:top;padding:14px 24px 14px 0;border-bottom:1px solid var(--t1-line)}
+.t1-roles thead th{font-family:var(--t1-serif);font-weight:500;color:var(--t1-acc);font-size:17px;border-bottom:1px solid var(--t1-mut);padding-top:0}
+.t1-roles tbody th{font-family:var(--t1-serif);font-weight:500;color:var(--t1-ink);font-size:19px;width:22%}
+.t1-roles td:nth-child(2){font-weight:500;color:var(--t1-ink);width:26%}
+.t1-roles tr:last-child td,.t1-roles tr:last-child th{border-bottom:none}
+@media (max-width:860px){
+  .t1-roles{margin-top:48px}
+  .t1-roles thead{position:absolute;left:-9999px}
+  .t1-roles tr{display:block;padding:16px 0;border-bottom:1px solid var(--t1-line)}
+  .t1-roles tbody th,.t1-roles td{display:block;width:auto;padding:0 0 4px;border:none}
+  .t1-roles tbody th{font-size:20px}
+  .t1-roles tr:last-child{border-bottom:none}
+}
+/* Jak pracuję: sześć zasad z ikonami */
+.t1-method__group{margin-bottom:64px}
+.t1-method__gtitle{font-size:22px;color:var(--t1-acc)!important;padding-bottom:12px;border-bottom:1px solid var(--t1-line);margin-bottom:36px}
+.t1-micon{width:80px;height:80px;display:block;margin-bottom:18px}
+.t1-mitem__n{font-family:var(--t1-serif);color:var(--t1-acc);font-size:15px;letter-spacing:.08em;margin:0 0 4px!important}
+.t1-mitem h4{font-family:var(--t1-serif);font-weight:500;color:var(--t1-ink);font-size:22px;line-height:1.2;margin:0 0 10px;text-wrap:balance}
+.t1-roles{margin-top:16px}
+.t1-roles__lead{max-width:62ch;margin:-8px 0 24px!important}
+@media (max-width:860px){.t1-micon{width:64px;height:64px}.t1-method__group{margin-bottom:48px}.t1-method__gtitle{margin-bottom:28px}}
