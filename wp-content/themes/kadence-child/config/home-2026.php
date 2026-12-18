@@ -32,7 +32,7 @@ return [
                 ['icon' => 'rozmowa', 'title' => 'Media relations', 'text' => 'Relacje z dziennikarzami, informacje prasowe, przygotowanie rzeczników i szkolenia medialne.'],
                 ['icon' => 'komunikacja-kryzysowa', 'title' => 'Komunikacja kryzysowa', 'text' => 'Plany na wypadek kryzysu, szkolenia zespołów i wsparcie w trakcie kryzysu.'],
                 ['icon' => 'efektywna-komunikacja-wspierajaca-zrownowazony-rozwoj', 'title' => 'Branże regulowane i ESG', 'text' => 'Komunikacja w finansach, ubezpieczeniach, energetyce i gospodarce odpadowej. Raporty ESG, monitoring mediów i analizy.'],
-                ['icon' => 'monitoring', 'title' => 'Kontrola jakości komunikacji', 'text' => 'Sprawdzam materiały przed publikacją, także te przygotowane z pomocą AI: zgodność ze źródłami, zrozumiałość dla odbiorcy, ryzyko nieporozumień i spójność z wcześniejszymi komunikatami. Zrozumiałość mierzę wskaźnikiem FOG-PL i klasą trudności tekstu, dopasowaną do konkretnej grupy odbiorców. Dostajesz listę poprawek z uzasadnieniem.'],
+                ['icon' => 'monitoring', 'title' => 'Kontrola jakości komunikacji', 'text' => 'Sprawdzam materiały przed publikacją, także te przygotowane z pomocą AI: zgodność ze źródłami, zrozumiałość dla odbiorcy, ryzyko nieporozumień i spójność z wcześniejszymi komunikatami. Zrozumiałość mierzę wskaźnikiem FOG‑PL i klasą trudności tekstu, dopasowaną do konkretnej grupy odbiorców. Dostajesz listę poprawek z uzasadnieniem.'],
             ],
         ],
         'approach' => [
@@ -41,10 +41,31 @@ return [
             'lead' => 'Treści napisane przez AI są tanie i jest ich coraz więcej. Rośnie przez to wartość sprawdzenia, czy komunikat jest prawdziwy, zrozumiały i bezpieczny dla firmy. Doświadczenie z 25 lat pracy w mediach i komunikacji zamieniam w kryteria i procedury, które działają także pod presją czasu.',
             'anim_label' => 'Animacja: strumień treści przechodzi przez trzy bramki kontroli jakości.',
             'gates' => ['źródła', 'zrozumiałość', 'ryzyko'],
-            'items' => [
-                ['title' => 'Najpierw mechanizm', 'text' => 'Zaczynam od tego, jak działa sytuacja: kto decyduje, czego się obawia, od czego zależy wynik. Dopiero potem powstaje przekaz.'],
-                ['title' => 'Kryteria i test', 'text' => 'Każdy materiał ma sprawdzalne kryteria: zgodność ze źródłami, zrozumiałość dla odbiorcy, ryzyko nieporozumienia. Decyzje, które da się cofnąć, sprawdzam w praktyce.'],
-                ['title' => 'Kto pisze, ten nie ocenia', 'text' => 'Tworzenie i ocena są rozdzielone. Fakty, twierdzenia źródeł, wnioski i hipotezy oznaczam osobno, więc wiesz, na czym opiera się każda rekomendacja.'],
+            'groups' => [
+                [
+                    'title' => 'Zasady pracy',
+                    'items' => [
+                        ['icon' => 'mechanizm', 'title' => 'Najpierw mechanizm', 'text' => 'Zanim powstanie przekaz, ustalam, jak działa sytuacja: kto decyduje, czego się obawia i od czego zależy wynik. Dopiero potem piszę.'],
+                        ['icon' => 'waga', 'title' => 'Dokładność na miarę ryzyka', 'text' => 'Nakład sprawdzania zależy od tego, ile kosztuje błąd i czy decyzję da się cofnąć. Decyzje odwracalne sprawdzam w praktyce, a nie w kolejnej analizie.'],
+                        ['icon' => 'role', 'title' => 'Kto pisze, ten nie ocenia', 'text' => 'Autor, recenzent i decydent to trzy różne role, także wtedy, gdy część pracy wykonuje AI. Fakty, twierdzenia źródeł, wnioski i hipotezy oznaczam osobno.'],
+                    ],
+                ],
+                [
+                    'title' => 'Kontrola jakości',
+                    'items' => [
+                        ['icon' => 'lejek', 'title' => 'Mniej szumu', 'text' => 'Z materiału zostają fakty i konkrety. Puste zwroty, ogólniki i zdania bez treści wypadają, zanim tekst trafi do odbiorcy.'],
+                        ['icon' => 'koszt', 'title' => 'Koszt systemu pod kontrolą', 'text' => 'Każda reguła i każde narzędzie zostają tylko wtedy, gdy oszczędzają więcej czasu, niż kosztuje ich utrzymanie. Prosta działająca ścieżka ma pierwszeństwo.'],
+                        ['icon' => 'audyt', 'title' => 'Audyt zrozumiałości', 'text' => 'Zrozumiałość mierzę wskaźnikiem FOG‑PL i klasą trudności dla konkretnej grupy odbiorców. Źródła i liczby sprawdzam osobno.'],
+                    ],
+                ],
+            ],
+            'roles_title' => 'Trzy role w każdym materiale',
+            'roles_lead'  => 'Tak wygląda zasada „kto pisze, ten nie ocenia” w praktyce. Dotyczy tekstów pisanych przez ludzi i przez modele.',
+            'roles_head'  => ['Etap', 'Rola', 'Cel'],
+            'roles' => [
+                ['Wersja robocza', 'Autor', 'Zebranie materiału i pierwszy tekst. Może to być człowiek albo model.'],
+                ['Sprawdzenie', 'Niezależny recenzent', 'Luki w logice, liczby, źródła. Nigdy ten sam, kto pisał.'],
+                ['Decyzja', 'Decydent', 'Kontekst, język odbiorcy, ostateczna akceptacja. Ta rola zostaje po stronie człowieka.'],
             ],
         ],
         'projects' => [
@@ -185,7 +206,7 @@ return [
                 ['icon' => 'rozmowa', 'title' => 'Media relations', 'text' => 'Journalist relations, press releases, spokesperson preparation and media training.'],
                 ['icon' => 'komunikacja-kryzysowa', 'title' => 'Crisis communications', 'text' => 'Crisis plans, team training and support while a crisis unfolds.'],
                 ['icon' => 'efektywna-komunikacja-wspierajaca-zrownowazony-rozwoj', 'title' => 'Regulated sectors and ESG', 'text' => 'Communications in finance, insurance, energy and waste management. ESG reporting, media monitoring and analysis.'],
-                ['icon' => 'monitoring', 'title' => 'Communication quality control', 'text' => 'I review materials before publication, including those prepared with AI: consistency with sources, clarity for the audience, risk of misunderstanding and consistency with earlier statements. I measure readability with the FOG-PL index and a difficulty grade matched to the target audience. You receive a list of corrections with reasons.'],
+                ['icon' => 'monitoring', 'title' => 'Communication quality control', 'text' => 'I review materials before publication, including those prepared with AI: consistency with sources, clarity for the audience, risk of misunderstanding and consistency with earlier statements. I measure readability with the FOG‑PL index and a difficulty grade matched to the target audience. You receive a list of corrections with reasons.'],
             ],
         ],
         'approach' => [
@@ -194,10 +215,31 @@ return [
             'lead' => 'AI-written content is cheap and there is more of it every month. That makes it more valuable to check whether a message is true, clear and safe for the company. I turn 25 years of experience in media and communications into criteria and procedures that hold up under time pressure.',
             'anim_label' => 'Animation: a stream of content passes three quality gates.',
             'gates' => ['sources', 'clarity', 'risk'],
-            'items' => [
-                ['title' => 'Mechanism first', 'text' => 'I start with how the situation works: who decides, what they are worried about, what the outcome depends on. The message comes after that.'],
-                ['title' => 'Criteria and testing', 'text' => 'Every piece has checkable criteria: consistency with sources, clarity for the audience, risk of misunderstanding. Decisions that can be reversed are tested in practice.'],
-                ['title' => 'The writer is not the reviewer', 'text' => 'Writing and reviewing are kept separate. Facts, source claims, conclusions and hypotheses are marked separately, so you know what each recommendation rests on.'],
+            'groups' => [
+                [
+                    'title' => 'Working principles',
+                    'items' => [
+                        ['icon' => 'mechanizm', 'title' => 'Mechanism first', 'text' => 'Before a message exists, I work out how the situation works: who decides, what they are worried about and what the outcome depends on. Only then do I write.'],
+                        ['icon' => 'waga', 'title' => 'Accuracy in proportion to risk', 'text' => 'How much checking a piece gets depends on what an error would cost and whether the decision can be reversed. Reversible decisions are tested in practice, not in another analysis.'],
+                        ['icon' => 'role', 'title' => 'The writer is not the reviewer', 'text' => 'Author, reviewer and decision-maker are three different roles, also when part of the work is done by AI. Facts, source claims, conclusions and hypotheses are marked separately.'],
+                    ],
+                ],
+                [
+                    'title' => 'Quality control',
+                    'items' => [
+                        ['icon' => 'lejek', 'title' => 'Less noise', 'text' => 'What stays is facts and specifics. Empty phrases, generalities and sentences without content are removed before the text reaches its audience.'],
+                        ['icon' => 'koszt', 'title' => 'System cost under control', 'text' => 'A rule or a tool stays only if it saves more time than it costs to maintain. A simple path that works comes first.'],
+                        ['icon' => 'audyt', 'title' => 'Readability audit', 'text' => 'I measure readability with the FOG‑PL index and a difficulty grade for the specific audience. Sources and figures are checked separately.'],
+                    ],
+                ],
+            ],
+            'roles_title' => 'Three roles in every piece of work',
+            'roles_lead'  => 'This is what "the writer is not the reviewer" looks like in practice. It applies to texts written by people and by models.',
+            'roles_head'  => ['Stage', 'Role', 'Purpose'],
+            'roles' => [
+                ['Draft', 'Author', 'Collecting the material and writing the first version. A person or a model.'],
+                ['Review', 'Independent reviewer', 'Gaps in logic, figures, sources. Never the person who wrote it.'],
+                ['Decision', 'Decision-maker', 'Context, the audience\'s language, final approval. This role stays with a person.'],
             ],
         ],
         'projects' => [

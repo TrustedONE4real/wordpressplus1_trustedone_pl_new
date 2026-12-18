@@ -183,6 +183,19 @@ function t1_page_seo(string $field): ?string {
     }
     return null;
 }
+
+/** Ikony kreskowe sekcji „Jak pracuję” (inline SVG, w stylu ikon w kółkach). */
+function t1_method_icon(string $key): string {
+    static $icons = null;
+    if ($icons === null) {
+        $icons = require get_stylesheet_directory() . '/config/method-icons.php';
+    }
+    $body = $icons[$key] ?? '';
+    if ($body === '') {
+        return '';
+    }
+    return '<svg class="t1-micon" viewBox="0 0 100 100" fill="none" stroke="#425359" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $body . '</svg>';
+}
 function t1_home_seo_title($title) {
     return t1_page_seo('title') ?? $title;
 }
